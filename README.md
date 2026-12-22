@@ -99,11 +99,11 @@ Después se actualizaron los archivos de Figma con una página «v2», creada co
 | Módulo `animacion.js`, que sustituye a tres librerías | Petición de probar JavaScript nativo en una copia antes de decidir |
 | Correcciones de responsive y accesibilidad | Conservar los diseños originales junto a las v2 |
 | Páginas v2 de Figma | Selección de fotos propias para Inicio, Fauna, Rescate y Conservación |
-| Encuadre y optimización de esas fotos | _[Daniela: añade aquí otros cambios tuyos]_ |
+| Encuadre y optimización de esas fotos | Revisión del resultado y cambio del texto de las tortugas para que coincida con la foto |
 
 ## Comparación con el proyecto manual
 
-El proyecto manual es **Tico Guide**, una guía de viajes por Costa Rica maquetada a mano, con ayuda puntual de IA para dudas de JavaScript y para redactar su README. Los dos proyectos comparten el país y el objetivo de darlo a conocer; cambia el enfoque.
+El proyecto manual es **Tico Guide**, una guía de viajes por Costa Rica maquetada a mano, con ayuda de IA en los wireframes, en dudas de JavaScript y en la redacción de su README. Los dos proyectos comparten el país y el objetivo de darlo a conocer; cambia el enfoque.
 
 | | Tico Guide (manual) | Wildlife Explorer (IA) |
 |---|---|---|
@@ -113,13 +113,29 @@ El proyecto manual es **Tico Guide**, una guía de viajes por Costa Rica maqueta
 | Interacciones | Menú, slider, mapa y galería | Mapa con zoom, juego, línea de tiempo y animaciones con scroll, entre otras |
 | Código | Más corto y fácil de seguir | Más extenso y complejo |
 
-> _Daniela: las respuestas siguientes son un borrador basado en lo que muestran los archivos. Cámbialas por tu experiencia real y borra esta nota._
+### Qué ha sido más rápido con IA
 
-- **Qué ha sido más rápido con IA:** tener las cinco páginas completas y probar animaciones complejas.
-- **Qué ha sido más difícil de controlar:** el límite de créditos de Figma Make, el origen de algunas imágenes y que la IA usara librerías que la PEC no permite.
-- **Qué partes del código hubo que corregir:** tres librerías externas, títulos que se salían de la pantalla en móvil, imágenes sin `alt` en el HTML y textos con poco contraste.
-- **Qué resultado es más fiel al diseño de la PEC 3:** _[Daniela: tu valoración. La v2 de Figma se hizo a partir de la web, así que la comparación justa es con el diseño original]_
-- **Qué he aprendido al comparar ambos procesos:** _[Daniela: tu respuesta]_
+Tener las cinco páginas completas y añadir animaciones e interacciones que, con mi nivel actual de JavaScript, me habrían costado mucho más en el proyecto manual.
+
+### Qué ha sido más difícil de controlar
+
+El código. En Tico Guide tuve más control, porque lo construí desde cero. También me limitaron los créditos de Figma Make: no pude aplicar los prompts con todo el detalle que necesitaba. Además, la IA añadió tres fotos cuyo origen no conozco.
+
+### Qué partes del código hubo que corregir
+
+- Tres librerías externas que la PEC no permite, sustituidas por JavaScript nativo.
+- Títulos que se salían de la pantalla en móvil.
+- Imágenes sin `alt` en el HTML y textos con poco contraste.
+
+### Qué resultado visual es más fiel al diseño de la PEC 3
+
+Los dos tienen un nivel de diseño parecido. Wildlife Explorer se alejó más de su diseño original, porque con Figma Make no pude llegar a lo que quería y lo continué con Claude. Creo que se alejó para bien: la página quedó más creativa y más interactiva, que era lo que yo buscaba desde el principio.
+
+### Qué he aprendido al comparar ambos procesos
+
+Con la página manual entendí mejor el código, porque pude ver desde cero cómo se hacía y cómo se estructuraba todo. A cambio, tuve más limitaciones con las animaciones y con JavaScript. Si la repitiera, me gustaría tener más experiencia en JavaScript para hacer más animaciones.
+
+Lo bueno de la IA es que reduce las limitaciones creativas, sobre todo cuando se está empezando en el desarrollo web.
 
 ## Fuentes y créditos
 

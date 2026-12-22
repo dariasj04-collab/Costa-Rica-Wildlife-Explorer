@@ -26,7 +26,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 ## Calidad y entrega
 - ✅ Aplicar `SKILLS.md`.
 - ⬜ Pasar el validador del W3C.
-- 🔄 Completar en el README los prompts y la comparación.
+- ✅ Completar en el README los prompts y la comparación.
 - ⬜ Revisión de la autora y fusión de las ramas en `main`.
 - ⬜ Publicar la web y anotar la URL.
 - ⬜ Entregar en Google Classroom (22-12-2026, 23:59).

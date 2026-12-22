@@ -103,7 +103,7 @@
   stage.addEventListener('pointermove', move);
   stage.addEventListener('pointerdown', move);
   stage.addEventListener('pointerleave', function () { trad = 150; });
-  var sx = parseFloat(spot.style.getPropertyValue('--x')) / 100, sy = parseFloat(spot.style.getPropertyValue('--y')) / 100;
+  var sx = parseFloat(getComputedStyle(spot).getPropertyValue('--x')) / 100, sy = parseFloat(getComputedStyle(spot).getPropertyValue('--y')) / 100;
   var visible = false;
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: .05 }).observe(stage); else visible = true;
   var t0 = 0;

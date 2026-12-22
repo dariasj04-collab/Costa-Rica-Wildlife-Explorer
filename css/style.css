@@ -12,6 +12,7 @@
   --moss: #12291f;
   --leaf: #1f4a35;
   --fern: #5f7f5a;
+  --fern-dark: #48663f; /* textos pequeños sobre fondo claro: contraste AA */
   --mist: #a3ad91;
   --sand: #d8c8a8;
   --bone: #efebdf;
@@ -644,6 +645,22 @@ html:not(.fine) .fine-only, html.fine .touch-only { display: none; }
 .ftr__links a { text-decoration: none; font-weight: 600; }
 .ftr__links a:hover { color: var(--lime); }
 .ftr__meta .link-btn { margin-bottom: 1rem; color: var(--lime); }
+
+/* VALORES DE DATOS ------------------------------------------
+   Antes estaban como estilos en línea en el HTML */
+.night__spot { --x: 52%; --y: 46%; }
+.bars li:nth-child(1) { --v: 935; }
+.bars li:nth-child(2) { --v: 257; }
+.bars li:nth-child(3) { --v: 248; }
+.bars li:nth-child(4) { --v: 216; }
+.ring:nth-child(1) { --now: 52; --goal: 60; }
+.ring:nth-child(2) { --now: 27.4; --goal: 30; }
+.ring:nth-child(3) { --now: 100; --goal: 100; }
+
+/* CONTRASTE AA sobre fondo claro ---------------------------- */
+.sec-h .eyebrow, .pledge .eyebrow { color: var(--fern-dark); }
+.found .sec-h .eyebrow { color: var(--bone); }
+.org__year, .org__place, .org__num span, .dir__note { color: var(--fern-dark); }
 
 /* RESPONSIVE ------------------------------------------------ */
 @media (max-width: 1080px) {

@@ -54,7 +54,7 @@
   function contourArt() {
     var s = '<svg class="contour-art" viewBox="0 0 400 200" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><rect width="400" height="200" fill="#12291f"/>';
     for (var k = 1; k < 14; k++) s += '<ellipse cx="270" cy="150" rx="' + (k * 26) + '" ry="' + (k * 15) + '" fill="none" stroke="#c8f560" stroke-opacity="' + (.5 - k * .03) + '"/>';
-    return s + '<text x="24" y="44" fill="#efebdf" font-size="34" font-weight="800" font-family="Inter Tight" letter-spacing="-1.5">3 821 m</text><text x="24" y="70" fill="#c8f560" font-size="15" font-style="italic" font-family="Newsreader">Cerro Chirripó</text></svg>';
+    return s + '<text x="24" y="44" fill="#efebdf" font-size="34" font-weight="800" font-family="Inter Tight" letter-spacing="-1.5">3 821 m</text><text x="24" y="70" fill="#c8f560" font-size="15" font-style="italic" font-family="Roboto Mono">Cerro Chirripó</text></svg>';
   }
   function render(i) {
     var r = R[i];

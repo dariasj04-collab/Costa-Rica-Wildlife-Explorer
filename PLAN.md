@@ -43,11 +43,13 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 | 22-12-2026 | Revisión en móvil: se detecta un desborde en Inicio, Fauna y Rescate | Claude |
 | 22-12-2026 | Se comprueba que la web usaba tres librerías no permitidas; prueba en una copia con JavaScript nativo | Autora y Claude |
 | 22-12-2026 | La autora elige siete fotos de Unsplash; se ajusta su encuadre en escritorio y móvil | Autora y Claude |
+| 22-12-2026 | Cambio de la tipografía de acento: de Newsreader a Roboto Mono | Autora y Claude |
 | 22-12-2026 | Creación del repositorio, ramas de IA y documentación | Autora y Claude |
 
 ## Decisiones
 - **JavaScript nativo:** las reglas de la PEC no permiten librerías externas. Las capturas de ambas versiones son casi iguales; lo que más cambia es la inercia del scroll.
 - **Diseño:** no se modifica sin permiso de la autora.
+- **Tipografía:** Roboto Mono sustituye a Newsreader en los títulos y detalles, por decisión de la autora.
 - **Originales de Figma:** se conservan para mostrar el proceso.
 - **Fotos:** la autora elige las imágenes; las que no tenían origen conocido se cambiaron por fotos de Unsplash.
 - **Tortugas:** la foto muestra adultas y no crías, así que se cambió el texto de esa sección.

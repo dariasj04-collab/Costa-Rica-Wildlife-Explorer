@@ -29,7 +29,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - ✅ Completar en el README los prompts y la comparación.
 - ✅ Fusión de las ramas en `main`, con el visto bueno de la autora.
 - 🔄 Revisión final de la autora en ordenador y móvil.
-- ⬜ Publicar la web y anotar la URL.
+- ✅ Publicar la web: <https://costa-rica-wildlife-explorer.vercel.app/> (Vercel).
 - ⬜ Entregar en Google Classroom (22-12-2026, 23:59).
 
 ## Historial
@@ -44,6 +44,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 | 22-12-2026 | Se comprueba que la web usaba tres librerías no permitidas; prueba en una copia con JavaScript nativo | Autora y Claude |
 | 22-12-2026 | La autora elige siete fotos de Unsplash; se ajusta su encuadre en escritorio y móvil | Autora y Claude |
 | 22-12-2026 | Cambio de la tipografía de acento: de Newsreader a Roboto Mono | Autora y Claude |
+| 22-12-2026 | Publicación en Vercel; se corrigen las fichas de perezoso, rana y tucán, que no mostraban todos sus datos | Autora y Claude |
 | 22-12-2026 | Creación del repositorio, ramas de IA y documentación | Autora y Claude |
 
 ## Decisiones

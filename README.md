@@ -77,7 +77,7 @@ Empecé los wireframes y el diseño con **Figma Make**, pero los créditos se me
 
 El prompt inicial pedía React y Vite, textos en inglés y cuatro páginas. La versión final usa HTML, CSS y JavaScript nativo, está en español y tiene cinco páginas, porque se añadió la de centros de rescate.
 
-Después se actualizaron los archivos de Figma con una página «v2», creada con IA **a partir de la web ya hecha**. Las páginas originales se conservan en los mismos archivos para mostrar el punto de partida.
+Después se actualizaron los archivos de Figma con una página «v2», creada con IA **a partir de la web ya hecha**. Las páginas originales se conservan en los mismos archivos para mostrar el punto de partida. El diseño v2 es una referencia: sus marcos llevan el nombre de cada foto, y las imágenes definitivas se ven en la web.
 
 | Página | Cambio respecto al wireframe original |
 |---|---|

@@ -9,7 +9,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - ✅ Wireframes originales (PEC 2) y diseño original (PEC 3), empezados con Figma Make.
 - ✅ Dirección visual final y cinco páginas con Claude.
 - ✅ Páginas v2 en Figma, creadas a partir de la web.
-- 🔄 Colocar las fotos en el diseño v2 de Figma.
+- ✅ Actualizar las páginas v2 con la tipografía, los textos y el selector de idioma de la web.
 
 ## Maquetación
 - ✅ HTML semántico de las cinco páginas.
@@ -53,6 +53,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - **Diseño:** no se modifica sin permiso de la autora.
 - **Tipografía:** Roboto Mono sustituye a Newsreader en los títulos y detalles, por decisión de la autora.
 - **Originales de Figma:** se conservan para mostrar el proceso.
+- **Fotos en Figma:** el diseño v2 es una referencia y sus marcos indican el nombre de cada foto, sin la imagen. Las fotos definitivas están en la web.
 - **Fotos:** la autora elige las imágenes; las que no tenían origen conocido se cambiaron por fotos de Unsplash.
 - **Tortugas:** la foto muestra adultas y no crías, así que se cambió el texto de esa sección.
 - **Temática:** distinta de la de Tico Guide, aunque los dos proyectos tratan sobre Costa Rica.

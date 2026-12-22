@@ -19,13 +19,13 @@ Imágenes que usa la web, con su autor y licencia. Las fotos sin optimizar no se
 | `fotos/arenal.jpg` | Volcán Arenal sobre el bosque | [Bernard Gagnon](https://commons.wikimedia.org/wiki/File:Arenal_Volcano_01.jpg) | CC0 |
 | `fotos/osa.jpg` | Sendero en el Parque Nacional Corcovado | [rob Stoeltje](https://commons.wikimedia.org/wiki/File:Corcovado_National_Park_%288457345978%29.jpg) | CC BY 2.0 |
 | `fotos/territorio.jpg` | Montañas de Monteverde cubiertas de bosque | [Cephas](https://commons.wikimedia.org/wiki/File:Monteverde_Costa_Rica_01.jpg) | CC BY-SA 4.0 |
-| `fotos/bosque-nuboso.jpg` | Niebla entre las laderas de un bosque tropical | _pendiente_ | _pendiente_ |
+| `fotos/bosque-nuboso.jpg` | Niebla entre las laderas de un bosque tropical | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
 | `fotos/amenazas.jpg` | Fragmento de bosque rodeado de plantaciones de palma | [T. R. Shankar Raman](https://commons.wikimedia.org/wiki/File:Oil_palm_forest_fragment_Costa_Rica.JPG) | CC BY-SA 4.0 |
 | `fotos/org1.jpg` | Perezoso en un centro de rehabilitación de Costa Rica | [Connor Lee](https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_%28rehabilitation_center,_Costa_Rica%29.jpg) | CC BY-SA 3.0 |
 | `fotos/org2.jpg` | Mono aullador de manto | [Paul Harrison](https://commons.wikimedia.org/wiki/File:Mantled_howler_Alouatta_palliata_Costa_Rica_9371.jpg) | CC BY-SA 4.0 |
 | `fotos/org3.jpg` | Lapa roja en vuelo | [ImagePerson](https://commons.wikimedia.org/wiki/File:Scarlet_Macaw_%28Ara_macao%29_Costa_Rica_8598.jpg) | CC BY 4.0 |
 | `fotos/org4.jpg` | Tucán pico iris | [Bernard Gagnon](https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_in_Costa_Rica_01.jpg) | CC0 |
-| `fotos/jaguar-retrato.jpg` | Jaguar mirando de frente (Inicio) | _pendiente_ | _pendiente_ |
-| `fotos/jaguar-banner.jpg` | Jaguar mirando de frente (banner de Fauna) | _pendiente_ | _pendiente_ |
-| `fotos/tortugas-playa.jpg` | Tortugas marinas adultas en una playa de arena oscura | _pendiente_ | _pendiente_ |
-| `fotos/lapas-banner.jpg` | Dos lapas rojas posadas en una rama | _pendiente_ | _pendiente_ |
+| `fotos/jaguar-retrato.jpg` | Jaguar mirando de frente (Inicio) | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `fotos/jaguar-banner.jpg` | Jaguar mirando de frente (banner de Fauna) | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `fotos/tortugas-playa.jpg` | Tortugas marinas adultas en una playa de arena oscura | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `fotos/lapas-banner.jpg` | Dos lapas rojas posadas en una rama | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |

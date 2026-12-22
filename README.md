@@ -54,6 +54,7 @@ flowchart LR
 │   ├── core.js          # cabecera, menú, contadores y diálogos
 │   └── home.js, fauna.js, eco.js, rescate.js, cons.js   # uno por página
 ├── assets/img/          # fotografías
+├── prompts/             # prompt inicial completo
 └── vendor/              # tipografías Inter Tight y Newsreader
 ```
 
@@ -70,6 +71,8 @@ Para verla en local, abre la carpeta con **Live Server** y entra en `index.html`
 
 Empecé los wireframes y el diseño con **Figma Make**, pero los créditos se me acababan cada vez que pedía cambios y no pude llegar al resultado que buscaba. Por eso continué el diseño con **Claude**, hasta la versión actual de la web.
 
+El prompt inicial pedía React y Vite, textos en inglés y cuatro páginas. La versión final usa HTML, CSS y JavaScript nativo, está en español y tiene cinco páginas, porque se añadió la de centros de rescate.
+
 Después se actualizaron los archivos de Figma con una página «v2», creada con IA **a partir de la web ya hecha**. Las páginas originales se conservan en los mismos archivos para mostrar el punto de partida.
 
 | Página | Cambio respecto al wireframe original |
@@ -82,7 +85,7 @@ Después se actualizaron los archivos de Figma con una página «v2», creada co
 
 ## Prompts principales
 
-1. _[Daniela: pega aquí el prompt con el que pediste la primera versión de la web]_
+1. **Prompt inicial para Figma Make:** pedía una expedición interactiva por la fauna de Costa Rica, con fotografía a pantalla completa, titulares grandes, buscador y filtros, mapa de regiones y una sección de conservación. Está completo en [`prompts/prompt-inicial-figma-make.md`](prompts/prompt-inicial-figma-make.md).
 2. «Crea una v2 para los wireframes de la PEC 2 y el diseño de la PEC 3», sin tocar la web y conservando los originales.
 3. «Hagamos una carpeta aparte para ver cómo se visualiza la página con JavaScript nativo y ver qué tan diferente cambia».
 4. Preparar los archivos `README`, `PLAN`, `AGENTS`, `SKILLS` y `GIT` según los ejemplos del profesor.

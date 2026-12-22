@@ -1,0 +1,122 @@
+# Costa Rica Wildlife Explorer · PEC 6 — Proyecto con IA
+
+Web educativa e interactiva sobre la biodiversidad de Costa Rica: su fauna, sus ecosistemas, los centros de rescate y la conservación. Está construida con **HTML, CSS y JavaScript nativo**, con apoyo de inteligencia artificial.
+
+> Este es el **proyecto con IA** (PEC 6). El proyecto final del módulo es el manual, [Tico Guide](https://github.com/dariasj04-collab/Tico-Guide-Project).
+
+- **Autora:** Daniela Arias Jiménez · CEI, módulo de Diseño y Desarrollo Web
+- **Sitio publicado:** _pendiente_
+- **Diseño en Figma (PEC 3):** [página «DISEÑO v2»](https://www.figma.com/design/GthzKGHtEBr2Yia828HlTT/?node-id=2257-2)
+- **Wireframes en Figma (PEC 2):** [página «WIREFRAME v2»](https://www.figma.com/design/swcG8hGzQp8sPLukRGa84h/?node-id=193-2)
+
+## Archivos de trabajo con IA
+
+| Archivo | Para qué sirve |
+|---|---|
+| [`PLAN.md`](PLAN.md) | Estado de las tareas, historial y decisiones |
+| [`AGENTS.md`](AGENTS.md) | Roles de la IA y sus reglas |
+| [`SKILLS.md`](SKILLS.md) | Correcciones obligatorias y resultado de cada comprobación |
+| [`GIT.md`](GIT.md) | Estrategia de ramas |
+
+## Arquitectura
+
+```mermaid
+flowchart LR
+    Figma[Figma · PEC 2 y 3] --> IA[Claude]
+    IA --> HTML[HTML semántico]
+    IA --> CSS[CSS]
+    IA --> JS[JavaScript nativo]
+    HTML --> Revision[Revisión de la autora]
+    CSS --> Revision
+    JS --> Revision
+    Revision --> Main[Rama main]
+```
+
+## Páginas
+
+| Página | Contenido | Interacción principal |
+|---|---|---|
+| `index.html` | Descenso desde el Chirripó hasta el océano | Altímetro con el scroll y linterna nocturna |
+| `fauna.html` | Nueve especies | Filtros, fichas y juego «¿Quién se esconde?» |
+| `ecosistemas.html` | Siete regiones | Mapa con zoom y perfil de altitud |
+| `rescate.html` | Seis centros reales | Recorrido horizontal, filtro por zona y tarjetas giratorias |
+| `conservacion.html` | Recuperación del bosque | Línea de tiempo y árbol de compromisos |
+
+## Estructura
+
+```
+├── index.html, fauna.html, ecosistemas.html, rescate.html, conservacion.html
+├── css/style.css        # variables, componentes, páginas y responsive
+├── js/
+│   ├── inicio.js        # detecta movimiento reducido y tipo de puntero
+│   ├── animacion.js     # animaciones propias en JavaScript nativo
+│   ├── data.js          # especies, regiones, centros, fuentes y créditos
+│   ├── core.js          # cabecera, menú, contadores y diálogos
+│   └── home.js, fauna.js, eco.js, rescate.js, cons.js   # uno por página
+├── assets/img/          # fotografías
+└── vendor/              # tipografías Inter Tight y Newsreader
+```
+
+Para verla en local, abre la carpeta con **Live Server** y entra en `index.html`.
+
+## Herramientas de IA
+
+| Herramienta | Para qué se usó |
+|---|---|
+| **Figma Make** | Primeros wireframes y primera propuesta visual (PEC 2 y 3) |
+| **Claude** | Diseño y código de la web, versión v2 de los archivos de Figma, revisión técnica y borrador de esta documentación |
+
+## Evolución del diseño
+
+Empecé los wireframes y el diseño con **Figma Make**, pero los créditos se me acababan cada vez que pedía cambios y no pude llegar al resultado que buscaba. Por eso continué el diseño con **Claude**, hasta la versión actual de la web.
+
+Después se actualizaron los archivos de Figma con una página «v2», creada con IA **a partir de la web ya hecha**. Las páginas originales se conservan en los mismos archivos para mostrar el punto de partida.
+
+| Página | Cambio respecto al wireframe original |
+|---|---|
+| Inicio | Los bloques de tarjetas pasan a ser un descenso de la cumbre al océano |
+| Fauna | De 6 a 9 especies, filtros sin buscador y un juego |
+| Ecosistemas | De 5 a 7 regiones y un perfil de altitud |
+| Rescate | De 4 a 6 centros; un filtro por zona sustituye al buscador y a los desplegables |
+| Conservación | Línea de tiempo, metas del país y compromisos |
+
+## Prompts principales
+
+1. _[Daniela: pega aquí el prompt con el que pediste la primera versión de la web]_
+2. «Crea una v2 para los wireframes de la PEC 2 y el diseño de la PEC 3», sin tocar la web y conservando los originales.
+3. «Hagamos una carpeta aparte para ver cómo se visualiza la página con JavaScript nativo y ver qué tan diferente cambia».
+4. Preparar los archivos `README`, `PLAN`, `AGENTS`, `SKILLS` y `GIT` según los ejemplos del profesor.
+
+## Qué generó la IA y qué hice yo
+
+| Generado con IA | Decidido o hecho por mí |
+|---|---|
+| HTML, CSS y JavaScript de las cinco páginas | Tema, páginas y objetivo de la web |
+| Textos y selección de datos, con sus fuentes en `js/data.js` | Elección de la dirección visual final |
+| Módulo `animacion.js`, que sustituye a tres librerías | Petición de probar JavaScript nativo en una copia antes de decidir |
+| Correcciones de responsive y accesibilidad | Conservar los diseños originales junto a las v2 |
+| Páginas v2 de Figma | _[Daniela: añade aquí tus cambios, por ejemplo la selección de fotos]_ |
+
+## Comparación con el proyecto manual
+
+El proyecto manual es **Tico Guide**, una guía de viajes por Costa Rica maquetada a mano, con ayuda puntual de IA para dudas de JavaScript y para redactar su README. Los dos proyectos comparten el país y el objetivo de darlo a conocer; cambia el enfoque.
+
+| | Tico Guide (manual) | Wildlife Explorer (IA) |
+|---|---|---|
+| Tema | Viajar por Costa Rica | Fauna y conservación |
+| Páginas | 5 | 5 |
+| Proceso | 33 commits entre el 15 de noviembre y el 21 de diciembre | Primera versión completa generada con IA y corregida después por ramas |
+| Interacciones | Menú, slider, mapa y galería | Mapa con zoom, juego, línea de tiempo y animaciones con scroll, entre otras |
+| Código | Más corto y fácil de seguir | Más extenso y complejo |
+
+> _Daniela: las respuestas siguientes son un borrador basado en lo que muestran los archivos. Cámbialas por tu experiencia real y borra esta nota._
+
+- **Qué ha sido más rápido con IA:** tener las cinco páginas completas y probar animaciones complejas.
+- **Qué ha sido más difícil de controlar:** el límite de créditos de Figma Make, el origen de algunas imágenes y que la IA usara librerías que la PEC no permite.
+- **Qué partes del código hubo que corregir:** tres librerías externas, títulos que se salían de la pantalla en móvil, imágenes sin `alt` en el HTML y textos con poco contraste.
+- **Qué resultado es más fiel al diseño de la PEC 3:** _[Daniela: tu valoración. La v2 de Figma se hizo a partir de la web, así que la comparación justa es con el diseño original]_
+- **Qué he aprendido al comparar ambos procesos:** _[Daniela: tu respuesta]_
+
+## Fuentes y créditos
+
+Las fuentes de los datos y los autores de las fotografías están en `js/data.js` y se pueden consultar en la web, en «Fuentes y créditos de imágenes». El detalle de cada foto está en [`assets/img/README.md`](assets/img/README.md).

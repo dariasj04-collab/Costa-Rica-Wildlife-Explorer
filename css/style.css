@@ -646,6 +646,20 @@ html:not(.fine) .fine-only, html.fine .touch-only { display: none; }
 .ftr__links a:hover { color: var(--lime); }
 .ftr__meta .link-btn { margin-bottom: 1rem; color: var(--lime); }
 
+/* ENCUADRE de las fotos de fondo ---------------------------- */
+.stratum__bg img[data-media="playa"] { object-position: 12% 50%; }
+.stratum__bg img[data-media="jaguarRetrato"] { object-position: 35% 50%; }
+.phero__bg img[data-media="jaguarBanner"] { object-position: 82% 30%; }
+.phero__bg img[data-media="lapas"] { object-position: 74% 50%; }
+
+@media (max-width: 860px) {
+  /* En vertical la tortuga sube para quedar por encima del texto */
+  .stratum__bg img[data-media="playa"] {
+    height: 66%; object-position: 58% 50%;
+    -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent);
+  }
+}
+
 /* VALORES DE DATOS ------------------------------------------
    Antes estaban como estilos en línea en el HTML */
 .night__spot { --x: 52%; --y: 46%; }

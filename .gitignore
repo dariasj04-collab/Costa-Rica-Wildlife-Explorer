@@ -1,0 +1,15 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Fotos sin optimizar: solo se suben las versiones finales de assets/img
+imagenes-nuevas/
+
+# Dependencias, registros y datos privados
+node_modules/
+*.log
+.env

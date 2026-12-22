@@ -1,0 +1,11 @@
+# Finales de línea iguales en Mac, Windows y Linux
+* text=auto eol=lf
+
+# Archivos binarios: Git no intenta compararlos como texto
+*.jpg binary
+*.png binary
+*.webp binary
+*.woff2 binary
+
+# Código de terceros
+vendor/** linguist-vendored

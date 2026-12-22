@@ -6,21 +6,27 @@
   /* iris del héroe */
   var iris = d.querySelector('.iris__img');
   if (M) {
-    gsap.fromTo(iris, { '--iris': '0%' }, { '--iris': '44%', duration: 1.8, ease: 'expo.out', delay: .2 });
-    gsap.fromTo(iris, { '--iris': '44%' }, { '--iris': '150%', ease: 'none', immediateRender: false, scrollTrigger: { trigger: '#iris', start: 'top top', end: 'bottom top', scrub: true } });
+    Anima.fromTo(iris, { '--iris': '0%' }, { '--iris': '44%', duration: 1.8, ease: 'expo.out', delay: .2 });
+    Anima.fromTo(iris, { '--iris': '44%' }, { '--iris': '150%', ease: 'none', immediateRender: false, scroll: { trigger: '#iris', start: 'top top', end: 'bottom top', scrub: true } });
   } else iris.style.setProperty('--iris', '150%');
 
   /* recorrido horizontal */
   var track = d.getElementById('jr-track'), bar = d.getElementById('jr-bar');
   if (M) {
+    /* La sección se hace más alta y su contenido queda fijo con position: sticky.
+       El avance del scroll vertical mueve la fila en horizontal. */
+    var journey = d.getElementById('journey'), pin = journey.querySelector('.journey__pin'), pasos = track.querySelectorAll('.step__media img');
     var dist = function () { return Math.max(0, track.scrollWidth - innerWidth); };
-    gsap.to(track, {
-      x: function () { return -dist(); }, ease: 'none',
-      scrollTrigger: { trigger: '#journey', pin: '.journey__pin', start: 'top top', end: function () { return '+=' + (dist() + innerHeight * .3); }, scrub: 1, invalidateOnRefresh: true,
-        onUpdate: function (s) { bar.style.transform = 'scaleX(' + s.progress + ')'; } }
+    var extra = function () { return dist() + innerHeight * .3; };
+    var medidas = function () { journey.style.height = pin.offsetHeight + extra() + 'px'; };
+    pin.style.position = 'sticky'; pin.style.top = 0;
+    medidas(); window.addEventListener('resize', medidas); window.addEventListener('load', medidas);
+    Anima.alHacerScroll(function () { return -journey.getBoundingClientRect().top / extra(); }, function (p) {
+      track.style.transform = 'translateX(' + -p * dist() + 'px)';
+      bar.style.transform = 'scaleX(' + p + ')';
+      pasos.forEach(function (im) { im.style.scale = 1.2 - .2 * p; });
     });
-    gsap.utils.toArray('.step__media img').forEach(function (im) { gsap.fromTo(im, { scale: 1.2 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '#journey', start: 'top top', end: 'bottom bottom', scrub: true } }); });
-    gsap.from('.marquee li', { y: 40, opacity: 0, rotate: 3, duration: 1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: '.marquee', start: 'top 85%' } });
+    Anima.from('.marquee li', { y: 40, opacity: 0, rotate: 3, duration: 1, ease: 'expo.out', stagger: .06, scroll: { trigger: '.marquee', start: 'top 85%' } });
   }
 
   /* directorio */
@@ -53,16 +59,15 @@
       var shown = [];
       orgs.querySelectorAll('.org').forEach(function (li) { var ok = z === 'Todas' || li.dataset.zone === z; li.classList.toggle('is-out', !ok); if (ok) shown.push(li); });
       dp.querySelectorAll('.dpin').forEach(function (g) { g.classList.toggle('is-off', !(z === 'Todas' || C[+g.dataset.i].zona === z)); });
-      if (M) gsap.fromTo(shown, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'expo.out', stagger: .06 });
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
+      if (M) Anima.fromTo(shown, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'expo.out', stagger: .06 });
     });
     zones.appendChild(b);
   });
-  if (M) gsap.from('.org', { y: 60, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: orgs, start: 'top 85%' } });
+  if (M) Anima.from('.org', { y: 60, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scroll: { trigger: orgs, start: 'top 85%' } });
 
   /* tarjetas giratorias */
   d.querySelectorAll('.flip').forEach(function (f) {
     f.addEventListener('click', function () { f.setAttribute('aria-pressed', f.getAttribute('aria-pressed') !== 'true'); });
   });
-  if (M) gsap.from('.flips li', { y: 60, rotate: -3, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: '.flips', start: 'top 85%' } });
+  if (M) Anima.from('.flips li', { y: 60, rotate: -3, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scroll: { trigger: '.flips', start: 'top 85%' } });
 })();

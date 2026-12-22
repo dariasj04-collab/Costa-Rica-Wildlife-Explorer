@@ -44,7 +44,7 @@
   var vb = { x: HOME[0], y: HOME[1], w: HOME[2], h: HOME[3] };
   function setVB() { svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h); }
   function fly(x, y, w, h) {
-    if (M) gsap.to(vb, { x: x, y: y, w: w, h: h, duration: 1.6, ease: 'expo.inOut', onUpdate: setVB });
+    if (M) Anima.to(vb, { x: x, y: y, w: w, h: h, duration: 1.6, ease: 'expo.inOut', onUpdate: setVB });
     else { vb.x = x; vb.y = y; vb.w = w; vb.h = h; setVB(); }
   }
   function wide() { return innerWidth > 860; }
@@ -78,9 +78,9 @@
     var off = wide() ? -w * .08 : 0;
     fly(r.x - w / 2 + off, r.y - h / 2, w, h);
     if (M) {
-      if (first) gsap.fromTo(panel, { xPercent: wide() ? -8 : 0, yPercent: wide() ? 0 : 30, opacity: 0 }, { xPercent: 0, yPercent: 0, opacity: 1, duration: .9, ease: 'expo.out' });
-      gsap.fromTo('.region__body > *', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out', stagger: .035 });
-      gsap.fromTo('#rg-media > *', { scale: 1.15 }, { scale: 1, duration: 1.4, ease: 'expo.out' });
+      if (first) Anima.fromTo(panel, { xPercent: wide() ? -8 : 0, yPercent: wide() ? 0 : 30, opacity: 0 }, { xPercent: 0, yPercent: 0, opacity: 1, duration: .9, ease: 'expo.out' });
+      Anima.fromTo('.region__body > *', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out', stagger: .035 });
+      Anima.fromTo('#rg-media > *', { scale: 1.15 }, { scale: 1, duration: 1.4, ease: 'expo.out' });
     }
     history.replaceState(null, '', '#' + r.id);
     if (first) d.getElementById('region-x').focus({ preventScroll: true });
@@ -90,7 +90,7 @@
     var lastI = cur; cur = -1;
     fly(HOME[0], HOME[1], HOME[2], HOME[3]);
     function hide() { panel.hidden = true; }
-    if (M) gsap.to(panel, { opacity: 0, y: 20, duration: .4, ease: 'power2.in', onComplete: function () { hide(); gsap.set(panel, { y: 0 }); } }); else hide();
+    if (M) Anima.to(panel, { opacity: 0, y: 20, duration: .4, ease: 'power2.in', onComplete: function () { hide(); Anima.set(panel, { y: 0 }); } }); else hide();
     pins.querySelectorAll('.pin').forEach(function (p) { p.classList.remove('is-active'); });
     listEl.querySelectorAll('button').forEach(function (b) { b.classList.remove('is-active'); });
     history.replaceState(null, '', location.pathname);
@@ -109,10 +109,10 @@
   if (hi > -1) setTimeout(function () { open(hi); }, 700);
 
   if (M) {
-    gsap.from('.land-edge', { strokeDasharray: 4000, strokeDashoffset: 4000, duration: 3, ease: 'power2.inOut' });
-    gsap.from('#contours path', { opacity: 0, duration: 1.5, stagger: .12, delay: .6 });
-    gsap.from('.pin', { opacity: 0, scale: 0, transformOrigin: 'center', duration: .9, ease: 'back.out(2)', stagger: .08, delay: 1.2 });
-    gsap.from('.atlas__list li', { x: -30, opacity: 0, duration: .9, ease: 'expo.out', stagger: .05, delay: .4 });
+    Anima.from('.land-edge', { strokeDasharray: 4000, strokeDashoffset: 4000, duration: 3, ease: 'power2.inOut' });
+    Anima.from('#contours path', { opacity: 0, duration: 1.5, stagger: .12, delay: .6 });
+    Anima.from('.pin', { opacity: 0, scale: 0, transformOrigin: 'center', duration: .9, ease: 'back.out(2)', stagger: .08, delay: 1.2 });
+    Anima.from('.atlas__list li', { x: -30, opacity: 0, duration: .9, ease: 'expo.out', stagger: .05, delay: .4 });
   }
 
   /* ---------- Perfil de altitud ---------- */
@@ -153,7 +153,7 @@
     altEl.textContent = CR.fmt(shown);
     var z = ZONES[0]; ZONES.forEach(function (q) { if (a >= q[0]) z = q; });
     if (a < 1) z = ZONES[0];
-    if (z[1] !== lastZ) { lastZ = z[1]; zEl.textContent = z[1]; dEl.textContent = z[2]; if (M) gsap.fromTo([zEl, dEl], { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'expo.out', stagger: .05 }); }
+    if (z[1] !== lastZ) { lastZ = z[1]; zEl.textContent = z[1]; dEl.textContent = z[2]; if (M) Anima.fromTo([zEl, dEl], { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'expo.out', stagger: .05 }); }
     var side = t < .43 ? 'vertiente del Pacífico' : 'vertiente del Caribe';
     rng.setAttribute('aria-valuetext', CR.fmt(shown) + ' metros, ' + z[1] + ', ' + side);
   }
@@ -161,7 +161,7 @@
   /* el marcador se pasea solo la primera vez que aparece */
   if (M) {
     var o = { v: 40 };
-    gsap.to(o, { v: 430, duration: 3, ease: 'power2.inOut', scrollTrigger: { trigger: '#prof', start: 'top 70%' }, onUpdate: function () { rng.value = o.v; upd(); } });
-    gsap.from('#prof-line', { strokeDasharray: 3000, strokeDashoffset: 3000, duration: 2.4, ease: 'power2.inOut', scrollTrigger: { trigger: '#prof', start: 'top 75%' } });
+    Anima.to(o, { v: 430, duration: 3, ease: 'power2.inOut', scroll: { trigger: '#prof', start: 'top 70%' }, onUpdate: function () { rng.value = o.v; upd(); } });
+    Anima.from('#prof-line', { strokeDasharray: 3000, strokeDashoffset: 3000, duration: 2.4, ease: 'power2.inOut', scroll: { trigger: '#prof', start: 'top 75%' } });
   }
 })();

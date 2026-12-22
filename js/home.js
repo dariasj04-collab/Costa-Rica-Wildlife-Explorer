@@ -8,9 +8,9 @@
   try { seen = sessionStorage.getItem('crwe-intro') === '1'; } catch (e) {}
   function heroIn(delay) {
     if (!M) return;
-    gsap.from('.hero__title .ln > span', { yPercent: 110, duration: 1.5, ease: 'expo.out', stagger: .12, delay: delay });
-    gsap.from('.hero__img', { scale: 1.25, duration: 2.4, ease: 'expo.out', delay: delay - .2 });
-    gsap.from('.hero__eyebrow, .hero__lede, .hero__facts > div, .hero__cue', { y: 30, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .08, delay: delay + .4 });
+    Anima.from('.hero__title .ln > span', { yPercent: 110, duration: 1.5, ease: 'expo.out', stagger: .12, delay: delay });
+    Anima.from('.hero__img', { scale: 1.25, duration: 2.4, ease: 'expo.out', delay: delay - .2 });
+    Anima.from('.hero__eyebrow, .hero__lede, .hero__facts > div, .hero__cue', { y: 30, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .08, delay: delay + .4 });
   }
   if (!M || seen || !intro) {
     if (intro) intro.classList.add('is-done');
@@ -18,7 +18,7 @@
   } else {
     CR.lock(true);
     var num = d.getElementById('intro-num'), o = { v: 0 };
-    var tl = gsap.timeline({ onComplete: finish });
+    var tl = Anima.timeline();
     tl.from('.intro__in', { opacity: 0, y: 20, duration: .6, ease: 'power2.out' })
       .to(o, { v: 500000, duration: 2.1, ease: 'expo.inOut', onUpdate: function () { num.textContent = CR.fmt(o.v); } }, '<')
       .to('.intro__bar span', { scaleX: 1, duration: 2.1, ease: 'expo.inOut' }, '<')
@@ -29,19 +29,19 @@
       intro.classList.add('is-done'); CR.lock(false);
       try { sessionStorage.setItem('crwe-intro', '1'); } catch (e) {}
     };
-    tl.eventCallback('onComplete', finish);
-    var skip = function () { if (tl.progress() < 1) { tl.progress(1); } };
+    tl.alTerminar(finish);
+    var skip = function () { tl.saltar(); };
     d.getElementById('intro-skip').addEventListener('click', skip);
     d.addEventListener('keydown', function k(e) { if (e.key === 'Escape') { skip(); d.removeEventListener('keydown', k); } });
   }
 
   /* ---------- Héroe ---------- */
   if (M) {
-    gsap.to('.hero__media', { yPercent: 18, scale: 1.08, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to('.hero__content', { yPercent: -25, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true } });
+    Anima.to('.hero__media', { yPercent: 18, scale: 1.08, ease: 'none', scroll: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    Anima.to('.hero__content', { yPercent: -25, opacity: 0, ease: 'none', scroll: { trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true } });
     if (CR.fine) {
       var hm = d.querySelector('.hero__img');
-      var qx = gsap.quickTo(hm, 'x', { duration: 1.2, ease: 'power3' }), qy = gsap.quickTo(hm, 'y', { duration: 1.2, ease: 'power3' });
+      var qx = Anima.seguir(hm, 'x'), qy = Anima.seguir(hm, 'y');
       d.querySelector('.hero').addEventListener('mousemove', function (e) { qx((e.clientX / innerWidth - .5) * -30); qy((e.clientY / innerHeight - .5) * -20); });
     }
   }
@@ -67,7 +67,7 @@
     var z = zones[Math.round(f)];
     if (z !== lastZone) {
       lastZone = z; aZone.textContent = z;
-      if (M) gsap.fromTo(aZone, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'expo.out' });
+      if (M) Anima.fromTo(aZone, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'expo.out' });
     }
   }
   window.addEventListener('scroll', alti, { passive: true });
@@ -77,12 +77,12 @@
   if (M) {
     strata.forEach(function (s) {
       var kids = s.querySelectorAll('.stratum__txt > *');
-      gsap.from(kids, { y: 50, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: s, start: 'top 60%' } });
+      Anima.from(kids, { y: 50, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .08, scroll: { trigger: s, start: 'top 60%' } });
       var sp = s.querySelector('[data-float]');
-      if (sp) gsap.fromTo(sp, { y: 120 }, { y: -120, ease: 'none', scrollTrigger: { trigger: s, start: 'top bottom', end: 'bottom top', scrub: true } });
+      if (sp) Anima.fromTo(sp, { y: 120 }, { y: -120, ease: 'none', scroll: { trigger: s, start: 'top bottom', end: 'bottom top', scrub: true } });
     });
-    gsap.fromTo('.paramo__ridge.r3', { yPercent: 0 }, { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.stratum--paramo', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.fromTo('.paramo__ridge.r2', { yPercent: 0 }, { yPercent: 10, ease: 'none', scrollTrigger: { trigger: '.stratum--paramo', start: 'top top', end: 'bottom top', scrub: true } });
+    Anima.fromTo('.paramo__ridge.r3', { yPercent: 0 }, { yPercent: 18, ease: 'none', scroll: { trigger: '.stratum--paramo', start: 'top top', end: 'bottom top', scrub: true } });
+    Anima.fromTo('.paramo__ridge.r2', { yPercent: 0 }, { yPercent: 10, ease: 'none', scroll: { trigger: '.stratum--paramo', start: 'top top', end: 'bottom top', scrub: true } });
   }
   /* burbujas */
   var bub = d.querySelector('.bubbles');

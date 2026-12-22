@@ -5,7 +5,7 @@ Web educativa e interactiva sobre la biodiversidad de Costa Rica: su fauna, sus 
 > Este es el **proyecto con IA** (PEC 6). El proyecto final del módulo es el manual, [Tico Guide](https://github.com/dariasj04-collab/Tico-Guide-Project).
 
 - **Autora:** Daniela Arias Jiménez · CEI, módulo de Diseño y Desarrollo Web
-- **Sitio publicado:** _pendiente_
+- **Sitio publicado:** <https://costa-rica-wildlife-explorer.vercel.app/>
 - **Diseño en Figma (PEC 3):** [página «DISEÑO v2»](https://www.figma.com/design/GthzKGHtEBr2Yia828HlTT/?node-id=2257-2)
 - **Wireframes en Figma (PEC 2):** [página «WIREFRAME v2»](https://www.figma.com/design/swcG8hGzQp8sPLukRGa84h/?node-id=193-2)
 

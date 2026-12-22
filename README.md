@@ -42,6 +42,8 @@ flowchart LR
 | `rescate.html` | Seis centros reales | Recorrido horizontal, filtro por zona y tarjetas giratorias |
 | `conservacion.html` | Recuperación del bosque | Línea de tiempo y árbol de compromisos |
 
+La web se puede leer en **español, inglés, alemán y francés** con el selector de la cabecera. Las traducciones están hechas con IA.
+
 ## Estructura
 
 ```
@@ -51,6 +53,8 @@ flowchart LR
 │   ├── inicio.js        # detecta movimiento reducido y tipo de puntero
 │   ├── animacion.js     # animaciones propias en JavaScript nativo
 │   ├── data.js          # especies, regiones, centros, fuentes y créditos
+│   ├── idiomas.js       # diccionario español, inglés, alemán y francés
+│   ├── traductor.js     # selector de idioma
 │   ├── core.js          # cabecera, menú, contadores y diálogos
 │   └── home.js, fauna.js, eco.js, rescate.js, cons.js   # uno por página
 ├── assets/img/          # fotografías

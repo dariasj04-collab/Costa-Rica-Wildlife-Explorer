@@ -55,7 +55,7 @@ flowchart LR
 │   └── home.js, fauna.js, eco.js, rescate.js, cons.js   # uno por página
 ├── assets/img/          # fotografías
 ├── prompts/             # prompt inicial completo
-└── vendor/              # tipografías Inter Tight y Newsreader
+└── vendor/              # tipografías Inter Tight y Roboto Mono
 ```
 
 Para verla en local, abre la carpeta con **Live Server** y entra en `index.html`.
@@ -99,6 +99,7 @@ Después se actualizaron los archivos de Figma con una página «v2», creada co
 | Módulo `animacion.js`, que sustituye a tres librerías | Petición de probar JavaScript nativo en una copia antes de decidir |
 | Correcciones de responsive y accesibilidad | Conservar los diseños originales junto a las v2 |
 | Páginas v2 de Figma | Selección de fotos propias para Inicio, Fauna, Rescate y Conservación |
+| Integración de la tipografía | Elección de Roboto Mono para los acentos |
 | Encuadre y optimización de esas fotos | Revisión del resultado y cambio del texto de las tortugas para que coincida con la foto |
 
 ## Comparación con el proyecto manual

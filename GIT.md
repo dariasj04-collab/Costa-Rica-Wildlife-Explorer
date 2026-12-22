@@ -15,6 +15,7 @@ El trabajo de la IA va en ramas propias para que se vea qué generó y se pueda 
 | `ia/accesibilidad-semantica` | Aplica `SKILLS.md`: `alt`, contraste, `defer` y sin estilos en línea |
 | `ia/documentacion` | `README`, `PLAN`, `AGENTS`, `SKILLS` y `GIT` |
 | `ia/fotos` | Coloca las fotos elegidas por la autora y ajusta su encuadre |
+| `ia/tipografia` | Cambia Newsreader por Roboto Mono, a petición de la autora |
 
 Cada rama parte de la anterior, así que se fusionan en ese orden.
 

@@ -25,7 +25,7 @@ Estado a 22-12-2026: ✅ comprobado · 🔄 en parte · ⬜ pendiente
 - ✅ Sin desborde horizontal a 320, 360, 390, 430, 560 y 600 px.
 - ✅ Los títulos largos con flecha caben en la pantalla.
 - ✅ El menú, los filtros y las fichas funcionan en móvil.
-- ⬜ Prueba en un móvil real.
+- ✅ Prueba en un móvil real, hecha por la autora.
 
 ## JavaScript
 - ✅ Nativo, sin librerías externas.

@@ -31,12 +31,12 @@
   /* filtros */
   var fwrap = d.getElementById('filters');
   window.GROUPS.forEach(function (g, i) {
-    var b = CR.el('button', { type: 'button', class: 'filter', 'aria-pressed': i === 0 ? 'true' : 'false' }, g);
+    var b = CR.el('button', { type: 'button', class: 'filter', 'aria-pressed': i === 0 ? 'true' : 'false', 'data-grupo': g }, g);
     b.addEventListener('click', function () { filter(g); });
     fwrap.appendChild(b);
   });
   function filter(g) {
-    fwrap.querySelectorAll('.filter').forEach(function (b) { b.setAttribute('aria-pressed', b.textContent === g); });
+    fwrap.querySelectorAll('.filter').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.grupo === g); });
     var shown = [];
     [].forEach.call(list.children, function (li) {
       var ok = g === 'Todos' || li.dataset.group === g;
@@ -97,14 +97,14 @@
     var choices = shuffle([s].concat(shuffle(SP.filter(function (x) { return x.id !== s.id; })).slice(0, 2)));
     opts.innerHTML = '';
     choices.forEach(function (c2) {
-      var b = CR.el('button', { type: 'button', class: 'opt' }, c2.nombre);
+      var b = CR.el('button', { type: 'button', class: 'opt', 'data-id': c2.id }, c2.nombre);
       b.addEventListener('click', function () { answer(b, c2.id === s.id, s); });
       opts.appendChild(b);
     });
     if (M) Anima.from(opts.children, { y: 20, opacity: 0, duration: .6, ease: 'expo.out', stagger: .06 });
   }
   function answer(btn, ok, s) {
-    opts.querySelectorAll('.opt').forEach(function (b) { b.disabled = true; if (b.textContent === s.nombre) b.classList.add('is-right'); });
+    opts.querySelectorAll('.opt').forEach(function (b) { b.disabled = true; if (b.dataset.id === s.id) b.classList.add('is-right'); });
     if (!ok) btn.classList.add('is-wrong'); else { score++; sEl.textContent = score; }
     frame.classList.add('is-revealed');
     msg.innerHTML = (ok ? '¡Exacto! ' : 'Era ') + '<em>' + s.nombre + '</em>' + (ok ? '.' : '.');

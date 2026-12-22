@@ -21,6 +21,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 
 ## Interacción
 - ✅ Menú, filtros, fichas, juego, mapa, línea de tiempo y árbol de compromisos.
+- ✅ Selector de cuatro idiomas: español, inglés, alemán y francés.
 - ✅ Sustituir las librerías externas por JavaScript nativo.
 
 ## Calidad y entrega

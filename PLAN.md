@@ -31,7 +31,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - ✅ Fusión de las ramas en `main`, con el visto bueno de la autora.
 - ✅ Revisión de la autora: README, idiomas y web en su móvil.
 - ✅ Publicar la web: <https://costa-rica-wildlife-explorer.vercel.app/> (Vercel).
-- ⬜ Entregar en Google Classroom (22-12-2026, 23:59).
+- ✅ Entregar en Google Classroom (22-12-2026).
 
 ## Historial
 

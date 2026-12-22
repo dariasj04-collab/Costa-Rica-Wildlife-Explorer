@@ -4,9 +4,9 @@
    ========================================================= */
 
 window.MEDIA = {
-  mono:       { src: 'assets/img/mono-capuchino.jpg',   alt: 'Mono capuchino cariblanco entre la vegetación', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
-  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Tiburones bajo la superficie del océano atravesada por rayos de luz', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
-  tiburon:    { src: 'assets/img/oceano-tiburon.jpg',   alt: 'Tiburón oceánico de puntas blancas visto desde arriba', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
+  mono:       { src: 'assets/img/mono-capuchino.jpg',   alt: 'Mono capuchino cariblanco entre la vegetación', by: 'Imagen aportada por la autora', lic: 'Origen y licencia sin confirmar' },
+  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Tiburones bajo la superficie del océano atravesada por rayos de luz', by: 'Imagen aportada por la autora', lic: 'Origen y licencia sin confirmar' },
+  tiburon:    { src: 'assets/img/oceano-tiburon.jpg',   alt: 'Tiburón oceánico de puntas blancas visto desde arriba', by: 'Imagen aportada por la autora', lic: 'Origen y licencia sin confirmar' },
   quetzal:    { src: 'assets/img/fotos/quetzal.jpg',    alt: 'Quetzal macho en el Parque Nacional Los Quetzales', by: 'Giles Laurent', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg' },
   jaguar:     { src: 'assets/img/fotos/jaguar.jpg',     alt: 'Jaguar descansando en Costa Rica', by: 'Justin Jensen', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Panthera_onca._Jaguar._Costa_Rica.jpg' },
   lapa:       { src: 'assets/img/fotos/lapa.jpg',       alt: 'Pareja de lapas rojas entre las hojas', by: 'Tim from Ithaca', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Ara_macao_-Costa_Rica-8_(1).jpg' },

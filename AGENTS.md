@@ -33,5 +33,5 @@ Todos los roles los ha desempeñado **Claude** (Anthropic). No son programas dis
 - Haz cambios pequeños y explica cada uno.
 - No añadas páginas ni secciones que no estén en `PLAN.md`.
 - Cumple `SKILLS.md` y trabaja en las ramas de `GIT.md`, nunca directamente en `main`.
-- No uses fotos sin autor y licencia conocidos.
+- No añadas fotos por tu cuenta e indica siempre cuáles no tienen autor o licencia confirmados.
 - La autora revisa el resultado antes de fusionarlo.

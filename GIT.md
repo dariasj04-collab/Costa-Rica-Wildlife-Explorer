@@ -14,6 +14,7 @@ El trabajo de la IA va en ramas propias para que se vea qué generó y se pueda 
 | `ia/responsive-movil` | Corrige los títulos que se salían de la pantalla en móvil |
 | `ia/accesibilidad-semantica` | Aplica `SKILLS.md`: `alt`, contraste, `defer` y sin estilos en línea |
 | `ia/documentacion` | `README`, `PLAN`, `AGENTS`, `SKILLS` y `GIT` |
+| `ia/fotos` | Coloca las fotos elegidas por la autora y ajusta su encuadre |
 
 Cada rama parte de la anterior, así que se fusionan en ese orden.
 

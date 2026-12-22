@@ -16,7 +16,8 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - ✅ Variables de color y tipografía.
 - ✅ Diseño adaptable a escritorio, tablet y móvil.
 - ✅ Corregir el desborde de los títulos en móvil.
-- 🔄 Sustituir las fotos sin origen conocido y optimizar las nuevas.
+- ✅ Cambiar las fotos elegidas por la autora y optimizarlas.
+- 🔄 Confirmar autor y licencia de las fotos marcadas como pendientes en `assets/img/README.md`.
 
 ## Interacción
 - ✅ Menú, filtros, fichas, juego, mapa, línea de tiempo y árbol de compromisos.
@@ -46,5 +47,6 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - **JavaScript nativo:** las reglas de la PEC no permiten librerías externas. Las capturas de ambas versiones son casi iguales; lo que más cambia es la inercia del scroll.
 - **Diseño:** no se modifica sin permiso de la autora.
 - **Originales de Figma:** se conservan para mostrar el proceso.
-- **Fotos:** se sustituyen las que no tienen autor ni licencia conocidos.
+- **Fotos:** la autora elige las imágenes; las que no tienen autor confirmado se indican como tales en los créditos.
+- **Tortugas:** la foto muestra adultas y no crías, así que se cambió el texto de esa sección.
 - **Temática:** distinta de la de Tico Guide, aunque los dos proyectos tratan sobre Costa Rica.

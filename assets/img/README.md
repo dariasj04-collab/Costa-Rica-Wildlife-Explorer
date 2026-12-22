@@ -4,9 +4,9 @@ Imágenes que usa la web, con su autor y licencia. Las fotos sin optimizar no se
 
 | Archivo | Qué muestra | Autor | Licencia |
 |---|---|---|---|
-| `mono-capuchino.jpg` | Mono capuchino cariblanco entre la vegetación | _por sustituir_ | _pendiente_ |
-| `oceano-superficie.jpg` | Tiburones bajo la superficie del océano atravesada por rayos de luz | _por sustituir_ | _pendiente_ |
-| `oceano-tiburon.jpg` | Tiburón oceánico de puntas blancas visto desde arriba | _por sustituir_ | _pendiente_ |
+| `mono-capuchino.jpg` | Mono capuchino cariblanco entre la vegetación | _sin confirmar_ | _pendiente_ |
+| `oceano-superficie.jpg` | Tiburones bajo la superficie del océano atravesada por rayos de luz | _sin confirmar_ | _pendiente_ |
+| `oceano-tiburon.jpg` | Tiburón oceánico de puntas blancas visto desde arriba | _sin confirmar_ | _pendiente_ |
 | `fotos/quetzal.jpg` | Quetzal macho en el Parque Nacional Los Quetzales | [Giles Laurent](https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg) | CC BY-SA 4.0 |
 | `fotos/jaguar.jpg` | Jaguar descansando en Costa Rica | [Justin Jensen](https://commons.wikimedia.org/wiki/File:Panthera_onca._Jaguar._Costa_Rica.jpg) | CC BY 2.0 |
 | `fotos/lapa.jpg` | Pareja de lapas rojas entre las hojas | [Tim from Ithaca](https://commons.wikimedia.org/wiki/File:Ara_macao_-Costa_Rica-8_%281%29.jpg) | CC BY 2.0 |

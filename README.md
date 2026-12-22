@@ -95,7 +95,8 @@ Después se actualizaron los archivos de Figma con una página «v2», creada co
 | Textos y selección de datos, con sus fuentes en `js/data.js` | Elección de la dirección visual final |
 | Módulo `animacion.js`, que sustituye a tres librerías | Petición de probar JavaScript nativo en una copia antes de decidir |
 | Correcciones de responsive y accesibilidad | Conservar los diseños originales junto a las v2 |
-| Páginas v2 de Figma | _[Daniela: añade aquí tus cambios, por ejemplo la selección de fotos]_ |
+| Páginas v2 de Figma | Selección de fotos propias para Inicio, Fauna, Rescate y Conservación |
+| Encuadre y optimización de esas fotos | _[Daniela: añade aquí otros cambios tuyos]_ |
 
 ## Comparación con el proyecto manual
 

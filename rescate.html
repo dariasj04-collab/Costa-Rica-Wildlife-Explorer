@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centros de rescate · Costa Rica Wildlife Explorer</title>
+<meta name="description" content="Cómo funcionan los centros de rescate de fauna en Costa Rica y seis organizaciones reales.">
+<meta name="theme-color" content="#050d09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23050d09'/%3E%3Ccircle cx='27' cy='12' r='3' fill='%23c8f560'/%3E%3Cpath d='M8 25c5-1 7-9 12-9s7 6 12 5' fill='none' stroke='%23efebdf' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) d.classList.add('fine');
+  })();
+</script>
+</head>
+<body data-page="rescate">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+<div class="wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="index.html" aria-label="Costa Rica Wildlife Explorer, inicio"><svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 25c5-1 7-9 12-9s7 6 12 5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 30c4 0 8-2 12-2s8 2 12 2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2"/><circle cx="27" cy="12" r="2.2" fill="currentColor"/></svg><span class="logo__txt">Costa Rica<br><b>Wildlife Explorer</b></span></a>
+  <nav class="nav" aria-label="Principal"><a href="fauna.html" class="nav__link"><i>01</i>Fauna</a><a href="ecosistemas.html" class="nav__link"><i>02</i>Ecosistemas</a><a href="rescate.html" class="nav__link is-active" aria-current="page"><i>03</i>Centros de rescate</a><a href="conservacion.html" class="nav__link"><i>04</i>Conservación</a></nav>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__txt">Menú</span><span class="burger__ico" aria-hidden="true"><i></i><i></i></span></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu__preview" aria-hidden="true"><img alt="" src="assets/img/mono-capuchino.jpg"></div>
+  <ol class="menu__list"><li><a href="index.html" data-img="assets/img/mono-capuchino.jpg"><i>00</i><span>Inicio</span></a></li><li><a href="fauna.html" data-img="assets/img/fotos/jaguar.jpg"><i>01</i><span>Fauna</span></a></li><li><a href="ecosistemas.html" data-img="assets/img/fotos/territorio.jpg"><i>02</i><span>Ecosistemas</span></a></li><li><a href="rescate.html" data-img="assets/img/fotos/org1.jpg" aria-current="page"><i>03</i><span>Centros de rescate</span></a></li><li><a href="conservacion.html" data-img="assets/img/fotos/habitats.jpg"><i>04</i><span>Conservación</span></a></li></ol>
+  <p class="menu__foot">Proyecto final · Diseño y Desarrollo Web · CEI</p>
+</div>
+
+<main id="main">
+  <section class="phero phero--iris" data-theme="dark" id="iris">
+    <div class="phero__bg iris__img"><img class="" data-media="org3" alt="" decoding="async"></div>
+    <div class="phero__in wrap">
+      <p class="eyebrow"><span class="dot"></span> 03 · Centros de rescate</p>
+      <h1 class="phero__h"><span class="ln"><span>Segundas</span></span><span class="ln"><span><em>oportunidades</em></span></span></h1>
+      <p class="phero__p">Cada año miles de animales silvestres llegan heridos, huérfanos o rescatados del tráfico ilegal. Estos son algunos de los lugares que los ayudan a volver al bosque.</p>
+    </div>
+  </section>
+
+  <section class="journey" id="journey" data-theme="dark" aria-labelledby="jr-h">
+    <div class="journey__pin">
+      <header class="journey__head wrap">
+        <h2 class="h2" id="jr-h">El camino <em>de vuelta</em></h2>
+        <div class="journey__prog" aria-hidden="true"><span id="jr-bar"></span></div>
+      </header>
+      <div class="journey__track" id="jr-track">
+        <article class="step">
+          <div class="step__media"><img class="" data-media="org2" alt="" loading="lazy" decoding="async"></div>
+          <p class="step__n">01</p>
+          <h3 class="step__h">Rescate</h3>
+          <p class="step__p">Vecinos, guardaparques y autoridades ambientales encuentran al animal herido, huérfano o decomisado y lo entregan a un centro autorizado.</p>
+        </article>
+        <article class="step">
+          <div class="step__media"><img class="" data-media="org1" alt="" loading="lazy" decoding="async"></div>
+          <p class="step__n">02</p>
+          <h3 class="step__h">Atención veterinaria</h3>
+          <p class="step__p">El equipo veterinario lo estabiliza y le hace un diagnóstico. Algunas heridas sanan en días y otras necesitan meses de cuidados.</p>
+        </article>
+        <article class="step">
+          <div class="step__media"><img class="" data-media="perezoso" alt="" loading="lazy" decoding="async"></div>
+          <p class="step__n">03</p>
+          <h3 class="step__h">Rehabilitación</h3>
+          <p class="step__p">El animal vuelve a aprender a trepar, a volar y a buscar alimento, con el menor contacto humano posible para que no pierda el miedo a las personas.</p>
+        </article>
+        <article class="step">
+          <div class="step__media"><img class="" data-media="lapa" alt="" loading="lazy" decoding="async"></div>
+          <p class="step__n">04</p>
+          <h3 class="step__h">Liberación</h3>
+          <p class="step__p">Si se recupera, vuelve a un área protegida. En el Jaguar Rescue Center, por ejemplo, pintan de colores las uñas de algunos perezosos para reconocerlos en libertad.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="causes" aria-labelledby="ca-h">
+    <div class="wrap">
+      <header class="sec-h">
+        <p class="eyebrow"><span class="dot"></span> Por qué llegan</p>
+        <h2 class="h2" id="ca-h">Casi siempre, por <em>causa humana</em></h2>
+      </header>
+      <ul class="marquee" aria-label="Causas más frecuentes de ingreso">
+        <li>Tráfico ilegal y mascotas</li><li>Electrocución en cables</li><li>Atropellos</li><li>Ataques de perros</li><li>Pérdida de bosque</li><li>Caídas de árboles</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="dir" aria-labelledby="dir-h">
+    <div class="wrap">
+      <header class="bar-head">
+        <h2 class="h2" id="dir-h">Seis centros, <em>un mismo propósito</em></h2>
+        <div class="filters" role="group" aria-label="Filtrar por zona" id="zones"></div>
+      </header>
+      <div class="dir__grid">
+        <div class="dir__map"><svg viewBox="-40 -40 1080 1053" id="dir-svg" role="img" aria-label="Ubicación de los centros en un mapa esquemático de Costa Rica"><path class="land land-path"/><path class="land-edge land-path"/><g id="dir-pins"></g></svg></div>
+        <ul class="orgs" id="orgs"></ul>
+      </div>
+      <p class="dir__note">Información pública de cada organización. Las fotografías son ilustrativas y no corresponden necesariamente al centro. Consulta su web antes de visitarlos.</p>
+    </div>
+  </section>
+
+  <section class="found" data-theme="dark" aria-labelledby="fd-h">
+    <div class="wrap">
+      <header class="sec-h">
+        <p class="eyebrow"><span class="dot"></span> Guía rápida</p>
+        <h2 class="h2" id="fd-h">Si encuentras un animal <em>silvestre</em></h2>
+        <p class="sec-h__p">Toca cada tarjeta para ver por qué.</p>
+      </header>
+      <ul class="flips">
+        <li><button class="flip" type="button" aria-pressed="false"><span class="flip__f"><b>01</b>No lo toques ni le des comida</span><span class="flip__b">Puede estar herido, asustado o transmitir enfermedades. La comida humana le hace daño y lo acostumbra a acercarse a las personas.</span></button></li>
+        <li><button class="flip" type="button" aria-pressed="false"><span class="flip__f"><b>02</b>Mantén la distancia y aleja a los perros</span><span class="flip__b">El estrés puede ser tan peligroso como una herida. Los ataques de perros están entre las causas más comunes de ingreso en los centros.</span></button></li>
+        <li><button class="flip" type="button" aria-pressed="false"><span class="flip__f"><b>03</b>Avisa a las autoridades ambientales</span><span class="flip__b">Contacta con el SINAC o con un centro de rescate autorizado. Ellos saben cómo trasladarlo sin ponerlo en riesgo.</span></button></li>
+        <li><button class="flip" type="button" aria-pressed="false"><span class="flip__f"><b>04</b>Nada de selfies con fauna</span><span class="flip__b">Movimientos como #StopAnimalSelfies, que apoya el Toucan Rescue Ranch, recuerdan que manipular fauna para una foto la estresa y alimenta su explotación.</span></button></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr" data-theme="dark">
+  <a class="ftr__next" href="conservacion.html">
+    <span class="ftr__kick">Sigue explorando</span>
+    <span class="ftr__big">Conservación <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+  </a>
+  <div class="ftr__grid">
+    <div>
+      <p class="ftr__claim">Conocer para <em>proteger.</em></p>
+      <p class="ftr__note">Sitio educativo creado como proyecto final del módulo de Diseño y Desarrollo Web (CEI), con apoyo de inteligencia artificial.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul class="ftr__links"><li><a href="index.html">Inicio</a></li><li><a href="fauna.html">Fauna</a></li><li><a href="ecosistemas.html">Ecosistemas</a></li><li><a href="rescate.html">Centros de rescate</a></li><li><a href="conservacion.html">Conservación</a></li></ul></nav>
+    <div class="ftr__meta">
+      <button class="link-btn" type="button" data-open-credits>Fuentes y créditos de imágenes</button>
+      <p>Datos verificados en fuentes públicas.<br>Las imágenes pertenecen a sus autores.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="credits" id="credits" aria-labelledby="credits-title">
+  <div class="credits__in">
+    <button class="icon-btn credits__x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <h2 id="credits-title">Fuentes y créditos</h2>
+    <div class="credits__cols">
+      <section><h3>Fuentes de los datos</h3><ol id="credits-sources"></ol></section>
+      <section><h3>Fotografías</h3><ul id="credits-media"></ul></section>
+    </div>
+  </div>
+</dialog>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/rescate.js"></script>
+</body>
+</html>

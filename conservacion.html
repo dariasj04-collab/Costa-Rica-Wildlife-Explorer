@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conservación · Costa Rica Wildlife Explorer</title>
+<meta name="description" content="La recuperación del bosque de Costa Rica en una línea de tiempo interactiva.">
+<meta name="theme-color" content="#050d09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23050d09'/%3E%3Ccircle cx='27' cy='12' r='3' fill='%23c8f560'/%3E%3Cpath d='M8 25c5-1 7-9 12-9s7 6 12 5' fill='none' stroke='%23efebdf' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) d.classList.add('fine');
+  })();
+</script>
+</head>
+<body data-page="cons">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+<div class="wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="index.html" aria-label="Costa Rica Wildlife Explorer, inicio"><svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 25c5-1 7-9 12-9s7 6 12 5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 30c4 0 8-2 12-2s8 2 12 2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2"/><circle cx="27" cy="12" r="2.2" fill="currentColor"/></svg><span class="logo__txt">Costa Rica<br><b>Wildlife Explorer</b></span></a>
+  <nav class="nav" aria-label="Principal"><a href="fauna.html" class="nav__link"><i>01</i>Fauna</a><a href="ecosistemas.html" class="nav__link"><i>02</i>Ecosistemas</a><a href="rescate.html" class="nav__link"><i>03</i>Centros de rescate</a><a href="conservacion.html" class="nav__link is-active" aria-current="page"><i>04</i>Conservación</a></nav>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__txt">Menú</span><span class="burger__ico" aria-hidden="true"><i></i><i></i></span></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu__preview" aria-hidden="true"><img alt="" src="assets/img/mono-capuchino.jpg"></div>
+  <ol class="menu__list"><li><a href="index.html" data-img="assets/img/mono-capuchino.jpg"><i>00</i><span>Inicio</span></a></li><li><a href="fauna.html" data-img="assets/img/fotos/jaguar.jpg"><i>01</i><span>Fauna</span></a></li><li><a href="ecosistemas.html" data-img="assets/img/fotos/territorio.jpg"><i>02</i><span>Ecosistemas</span></a></li><li><a href="rescate.html" data-img="assets/img/fotos/org1.jpg"><i>03</i><span>Centros de rescate</span></a></li><li><a href="conservacion.html" data-img="assets/img/fotos/habitats.jpg" aria-current="page"><i>04</i><span>Conservación</span></a></li></ol>
+  <p class="menu__foot">Proyecto final · Diseño y Desarrollo Web · CEI</p>
+</div>
+
+<main id="main">
+  <section class="phero" data-theme="dark">
+    <div class="phero__bg"><img class="" data-media="nuboso" alt="" decoding="async"></div>
+    <div class="phero__in wrap">
+      <p class="eyebrow"><span class="dot"></span> 04 · Conservación</p>
+      <h1 class="phero__h"><span class="ln"><span>El bosque</span></span><span class="ln"><span><em>que volvió</em></span></span></h1>
+      <p class="phero__p">Costa Rica perdió más de la mitad de sus bosques en el siglo XX y después consiguió recuperarlos. Esta es la historia, año a año.</p>
+    </div>
+  </section>
+
+  <section class="tl" id="tl" data-theme="dark" aria-labelledby="tl-h">
+    <div class="wrap tl__wrap">
+      <div class="tl__info">
+        <p class="eyebrow"><span class="dot"></span> Cobertura forestal</p>
+        <h2 class="h2" id="tl-h">200 años de bosque <em>en un gesto</em></h2>
+        <p class="tl__year" id="tl-year">1800</p>
+        <p class="tl__pct"><span id="tl-pct">91</span><small>% del territorio con bosque</small></p>
+        <div class="tl__card" aria-live="polite"><h3 id="tl-t"></h3><p id="tl-d"></p></div>
+        <button class="btn btn--lime" type="button" id="tl-play">Reproducir la historia <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </div>
+      <div class="tl__viz">
+        <canvas id="tl-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="tl__ctrl">
+        <input class="tl__range" type="range" id="tl-range" min="1800" max="2019" value="1800" step="1" aria-label="Año">
+        <ol class="tl__marks" id="tl-marks"></ol>
+      </div>
+    </div>
+    <p class="tl__note wrap">Datos de 1800, 1950, 1987 y 2019 según MINAE-SINAC y el Sexto Informe Nacional de Biodiversidad. Los años intermedios se interpolan.</p>
+  </section>
+
+  <section class="goals" aria-labelledby="goals-h">
+    <div class="wrap">
+      <header class="sec-h">
+        <p class="eyebrow"><span class="dot"></span> Metas del país</p>
+        <h2 class="h2" id="goals-h">Lo logrado y <em>lo que falta</em></h2>
+      </header>
+      <div class="rings">
+        <figure class="ring" style="--now:52;--goal:60"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__bg" cx="60" cy="60" r="52"/><circle class="ring__goal" cx="60" cy="60" r="52" pathLength="100"/><circle class="ring__now" cx="60" cy="60" r="52" pathLength="100"/></svg>
+          <figcaption><b><span data-count="52">0</span>%</b>de cobertura forestal<small>Meta nacional: 60 %, unas 400&nbsp;000 hectáreas de bosque restaurado.</small></figcaption></figure>
+        <figure class="ring" style="--now:27.4;--goal:30"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__bg" cx="60" cy="60" r="52"/><circle class="ring__goal" cx="60" cy="60" r="52" pathLength="100"/><circle class="ring__now" cx="60" cy="60" r="52" pathLength="100"/></svg>
+          <figcaption><b><span data-count="27.41" data-dec="2">0</span>%</b>del territorio protegido<small>Compromiso «30/30»: un 30 % de ecosistemas terrestres y marinos bajo protección.</small></figcaption></figure>
+        <figure class="ring" style="--now:100;--goal:100"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__bg" cx="60" cy="60" r="52"/><circle class="ring__goal" cx="60" cy="60" r="52" pathLength="100"/><circle class="ring__now" cx="60" cy="60" r="52" pathLength="100"/></svg>
+          <figcaption><b>×<span data-count="27">0</span></b>crece el Parque Isla del Coco<small>En 2021 se amplió 27 veces y se creó el Área Marina de Manejo Bicentenario.</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="threat" data-theme="dark" aria-labelledby="th-h">
+    <div class="threat__bg" data-parallax><img class="" data-media="fragmento" alt="" loading="lazy" decoding="async"></div>
+    <div class="wrap threat__in">
+      <p class="eyebrow"><span class="dot"></span> Amenazas</p>
+      <h2 class="h2" id="th-h">Una isla de bosque <em>no basta</em></h2>
+      <p>Aunque el país ha recuperado bosque, muchos fragmentos quedan aislados entre cultivos, carreteras y ciudades. Los animales necesitan corredores para moverse, encontrar pareja y alimento.</p>
+      <ul class="threat__list">
+        <li><b>Fragmentación</b> Parches de bosque sin conexión entre sí.</li>
+        <li><b>Tráfico de fauna</b> Animales capturados para venderlos como mascotas.</li>
+        <li><b>Pesca de aleta</b> Pone en peligro crítico a varias especies de tiburón.</li>
+        <li><b>Infraestructura</b> Cables y carreteras sin pasos para la fauna.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pledge" aria-labelledby="pl-h">
+    <div class="wrap pledge__wrap">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> Tu parte</p>
+        <h2 class="h2" id="pl-h">Haz crecer <em>tu árbol</em></h2>
+        <p class="sec-h__p">Marca los compromisos que puedes cumplir. Cada uno hace crecer el árbol.</p>
+        <ul class="pledge__list" id="pledge">
+          <li><label><input type="checkbox" value="0"><span>Elegir turismo responsable que no manipule animales</span></label></li>
+          <li><label><input type="checkbox" value="1"><span>No comprar ni compartir fotos de fauna silvestre como mascota</span></label></li>
+          <li><label><input type="checkbox" value="2"><span>Reducir el plástico que acaba en el mar</span></label></li>
+          <li><label><input type="checkbox" value="3"><span>Apoyar a un centro de rescate o a un proyecto de reforestación</span></label></li>
+          <li><label><input type="checkbox" value="4"><span>Contar a alguien lo que aprendiste aquí</span></label></li>
+        </ul>
+      </div>
+      <div class="tree" aria-live="polite">
+        <svg viewBox="0 0 300 360" id="tree-svg" aria-hidden="true"></svg>
+        <p class="tree__msg" id="tree-msg">Tu árbol todavía es una semilla.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr" data-theme="dark">
+  <a class="ftr__next" href="index.html">
+    <span class="ftr__kick">Sigue explorando</span>
+    <span class="ftr__big">Volver al inicio <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+  </a>
+  <div class="ftr__grid">
+    <div>
+      <p class="ftr__claim">Conocer para <em>proteger.</em></p>
+      <p class="ftr__note">Sitio educativo creado como proyecto final del módulo de Diseño y Desarrollo Web (CEI), con apoyo de inteligencia artificial.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul class="ftr__links"><li><a href="index.html">Inicio</a></li><li><a href="fauna.html">Fauna</a></li><li><a href="ecosistemas.html">Ecosistemas</a></li><li><a href="rescate.html">Centros de rescate</a></li><li><a href="conservacion.html">Conservación</a></li></ul></nav>
+    <div class="ftr__meta">
+      <button class="link-btn" type="button" data-open-credits>Fuentes y créditos de imágenes</button>
+      <p>Datos verificados en fuentes públicas.<br>Las imágenes pertenecen a sus autores.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="credits" id="credits" aria-labelledby="credits-title">
+  <div class="credits__in">
+    <button class="icon-btn credits__x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <h2 id="credits-title">Fuentes y créditos</h2>
+    <div class="credits__cols">
+      <section><h3>Fuentes de los datos</h3><ol id="credits-sources"></ol></section>
+      <section><h3>Fotografías</h3><ul id="credits-media"></ul></section>
+    </div>
+  </div>
+</dialog>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/cons.js"></script>
+</body>
+</html>

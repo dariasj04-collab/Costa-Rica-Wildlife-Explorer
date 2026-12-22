@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio · Costa Rica Wildlife Explorer</title>
+<meta name="description" content="Viaje interactivo por la biodiversidad de Costa Rica, de la cumbre del Chirripó al océano.">
+<meta name="theme-color" content="#050d09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23050d09'/%3E%3Ccircle cx='27' cy='12' r='3' fill='%23c8f560'/%3E%3Cpath d='M8 25c5-1 7-9 12-9s7 6 12 5' fill='none' stroke='%23efebdf' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) d.classList.add('fine');
+  })();
+</script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+<div class="wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="index.html" aria-label="Costa Rica Wildlife Explorer, inicio"><svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 25c5-1 7-9 12-9s7 6 12 5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 30c4 0 8-2 12-2s8 2 12 2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2"/><circle cx="27" cy="12" r="2.2" fill="currentColor"/></svg><span class="logo__txt">Costa Rica<br><b>Wildlife Explorer</b></span></a>
+  <nav class="nav" aria-label="Principal"><a href="fauna.html" class="nav__link"><i>01</i>Fauna</a><a href="ecosistemas.html" class="nav__link"><i>02</i>Ecosistemas</a><a href="rescate.html" class="nav__link"><i>03</i>Centros de rescate</a><a href="conservacion.html" class="nav__link"><i>04</i>Conservación</a></nav>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__txt">Menú</span><span class="burger__ico" aria-hidden="true"><i></i><i></i></span></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu__preview" aria-hidden="true"><img alt="" src="assets/img/mono-capuchino.jpg"></div>
+  <ol class="menu__list"><li><a href="index.html" data-img="assets/img/mono-capuchino.jpg" aria-current="page"><i>00</i><span>Inicio</span></a></li><li><a href="fauna.html" data-img="assets/img/fotos/jaguar.jpg"><i>01</i><span>Fauna</span></a></li><li><a href="ecosistemas.html" data-img="assets/img/fotos/territorio.jpg"><i>02</i><span>Ecosistemas</span></a></li><li><a href="rescate.html" data-img="assets/img/fotos/org1.jpg"><i>03</i><span>Centros de rescate</span></a></li><li><a href="conservacion.html" data-img="assets/img/fotos/habitats.jpg"><i>04</i><span>Conservación</span></a></li></ol>
+  <p class="menu__foot">Proyecto final · Diseño y Desarrollo Web · CEI</p>
+</div>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__in">
+    <p class="intro__count"><span id="intro-num">0</span></p>
+    <p class="intro__label">especies viven en <em>Costa Rica</em></p>
+  </div>
+  <div class="intro__bar"><span></span></div>
+  <button class="intro__skip" type="button" id="intro-skip">Saltar intro</button>
+</div>
+
+<main id="main">
+  <section class="hero" data-theme="dark" id="hero">
+    <div class="hero__media" data-depth=".6"><img class="hero__img" data-media="mono" alt="" decoding="async"></div>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <p class="eyebrow hero__eyebrow"><span class="dot"></span> Un viaje por la biodiversidad</p>
+      <h1 class="hero__title">
+        <span class="ln"><span>Costa</span></span>
+        <span class="ln"><span><em>Rica</em> <b class="hero__sup">vive</b></span></span>
+      </h1>
+      <div class="hero__row">
+        <p class="hero__lede">Del techo del país, a 3&nbsp;821&nbsp;m, a las aguas del Pacífico: un recorrido por los mundos que caben en un territorio pequeño.</p>
+        <dl class="hero__facts">
+          <div><dt>0,03&nbsp;%</dt><dd>de la superficie terrestre del planeta</dd></div>
+          <div><dt>≈ 6&nbsp;%</dt><dd>de la biodiversidad del mundo</dd></div>
+        </dl>
+      </div>
+    </div>
+    <a class="hero__cue" href="#descent"><span>Empieza el descenso</span><i></i></a>
+  </section>
+
+  <section class="descent" id="descent" aria-label="Descenso desde la cumbre hasta el océano">
+    <div class="alti" aria-hidden="true">
+      <div class="alti__in">
+        <p class="alti__k">Altitud</p>
+        <p class="alti__v"><span id="alti-num">3 821</span><small>m</small></p>
+        <div class="alti__scale"><span class="alti__fill" id="alti-fill"></span><span class="alti__sea">Nivel del mar</span></div>
+        <p class="alti__zone" id="alti-zone">Páramo</p>
+      </div>
+    </div>
+
+    <article class="stratum stratum--paramo" data-alt="3821" data-zone="Páramo" data-theme="dark">
+      <div class="paramo" aria-hidden="true">
+        <div class="paramo__sky"></div>
+        <div class="paramo__stars"></div>
+        <svg class="paramo__ridge r3" viewBox="0 0 1600 400" preserveAspectRatio="none"><path d="M0 260 120 210 230 240 360 160 470 200 600 120 720 180 820 140 960 220 1080 150 1200 200 1330 130 1460 190 1600 150V400H0Z"/></svg>
+        <svg class="paramo__ridge r2" viewBox="0 0 1600 400" preserveAspectRatio="none"><path d="M0 300 160 250 300 290 420 220 560 270 700 200 820 255 960 190 1090 260 1240 210 1380 270 1600 230V400H0Z"/></svg>
+        <div class="paramo__cloud c1"></div><div class="paramo__cloud c2"></div>
+        <svg class="paramo__ridge r1" viewBox="0 0 1600 400" preserveAspectRatio="none"><path d="M0 340 200 300 330 330 520 270 640 300 800 250 980 310 1120 280 1300 320 1460 290 1600 310V400H0Z"/></svg>
+      </div>
+      <div class="stratum__txt">
+        <p class="stratum__n">01 · 3&nbsp;821 m</p>
+        <h2 class="stratum__h">Sobre las <em>nubes</em></h2>
+        <p>En la cumbre del cerro Chirripó, el punto más alto de Costa Rica, el bosque da paso al páramo: pastos cortos, arbustos y lagunas de origen glaciar. En el último siglo no ha nevado aquí, pero a veces graniza.</p>
+        <a class="chip" href="ecosistemas.html#talamanca">Chirripó y Talamanca <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </article>
+
+    <article class="stratum" data-alt="1500" data-zone="Bosque nuboso" data-theme="dark">
+      <div class="stratum__bg" data-parallax><img class="" data-media="nuboso" alt="" loading="lazy" decoding="async"></div>
+      <div class="fog" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="stratum__txt">
+        <p class="stratum__n">02 · ≈ 1&nbsp;500 m</p>
+        <h2 class="stratum__h">El bosque que <em>bebe niebla</em></h2>
+        <p>En Monteverde las nubes quedan atrapadas entre los árboles. Musgos, orquídeas y bromelias cubren cada rama, y entre ellas vuela el quetzal.</p>
+        <a class="chip" href="fauna.html#quetzal">Quetzal <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+      <figure class="specimen" data-float><img class="" data-media="quetzal" alt="" loading="lazy" decoding="async"><figcaption><b>Quetzal</b><i>Pharomachrus mocinno</i></figcaption></figure>
+    </article>
+
+    <article class="stratum" data-alt="300" data-zone="Bosque lluvioso" data-theme="dark">
+      <div class="stratum__bg" data-parallax><img class="" data-media="osa" alt="" loading="lazy" decoding="async"></div>
+      <div class="stratum__txt">
+        <p class="stratum__n">03 · Tierras bajas</p>
+        <h2 class="stratum__h">Donde manda el <em>jaguar</em></h2>
+        <p>El Parque Nacional Corcovado, en la península de Osa, alberga 140 especies de mamíferos, 367 de aves y unas 500 de árboles. Es uno de los lugares con más vida por kilómetro cuadrado del planeta.</p>
+        <a class="chip" href="fauna.html#jaguar">Jaguar <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+      <figure class="specimen specimen--r" data-float><img class="" data-media="jaguar" alt="" loading="lazy" decoding="async"><figcaption><b>Jaguar</b><i>Panthera onca</i></figcaption></figure>
+    </article>
+
+    <article class="stratum" data-alt="0" data-zone="Costa" data-theme="dark">
+      <div class="stratum__bg" data-parallax><img class="" data-media="tortuga" alt="" loading="lazy" decoding="async"></div>
+      <div class="stratum__txt">
+        <p class="stratum__n">04 · 0 m</p>
+        <h2 class="stratum__h">La primera carrera <em>hacia el mar</em></h2>
+        <p>Cada temporada, las playas de Tortuguero reciben a las tortugas verdes que vuelven a anidar. Las crías salen de la arena y corren hacia el horizonte iluminado.</p>
+        <a class="chip" href="fauna.html#tortuga">Tortuga verde <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </article>
+
+    <article class="stratum stratum--sea" data-alt="-15" data-zone="Océano" data-theme="dark">
+      <div class="stratum__bg" data-parallax><img class="" data-media="superficie" alt="" loading="lazy" decoding="async"></div>
+      <div class="caustics" aria-hidden="true"></div>
+      <div class="bubbles" aria-hidden="true"></div>
+      <div class="stratum__txt">
+        <p class="stratum__n">05 · Bajo la superficie</p>
+        <h2 class="stratum__h">Un país <em>mayormente azul</em></h2>
+        <p>Solo el Parque Nacional Isla del Coco y el área marina que lo rodea protegen cerca de 160&nbsp;000&nbsp;km² de océano, tres veces la superficie continental del país.</p>
+        <a class="chip" href="ecosistemas.html#coco">Isla del Coco <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </article>
+
+    <article class="stratum stratum--deep" data-alt="-40" data-zone="Pacífico abierto" data-theme="dark">
+      <div class="stratum__bg" data-parallax><img class="" data-media="tiburon" alt="" loading="lazy" decoding="async"></div>
+      <div class="caustics caustics--deep" aria-hidden="true"></div>
+      <div class="stratum__txt">
+        <p class="stratum__n">06 · Aguas abiertas</p>
+        <h2 class="stratum__h">Guardianes del <em>azul</em></h2>
+        <p>Tiburones, mantarrayas y atunes recorren las aguas profundas del Pacífico. Varias especies de tiburón están en peligro crítico por la pesca de aleta.</p>
+        <a class="chip" href="fauna.html#oceanico">Tiburón oceánico <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </article>
+  </section>
+
+  <section class="night" id="night" data-theme="dark" aria-labelledby="night-h">
+    <div class="night__stage" id="night-stage">
+      <img class="night__img" data-media="rana" alt="" loading="lazy" decoding="async">
+      <div class="night__dark" aria-hidden="true"></div>
+      <button class="night__spot" type="button" style="--x:52%;--y:46%" aria-label="Descubrir: rana de ojos rojos"><span>Rana de ojos rojos<i>Agalychnis callidryas</i></span></button>
+    </div>
+    <div class="night__txt">
+      <p class="eyebrow"><span class="dot"></span> Modo linterna</p>
+      <h2 class="h2" id="night-h">De noche, el bosque <em>cambia de dueño</em></h2>
+      <p class="night__help"><span class="fine-only">Mueve la linterna por la oscuridad.</span><span class="touch-only">Arrastra el dedo para iluminar.</span> Alguien te está mirando.</p>
+    </div>
+  </section>
+
+  <section class="counts" aria-labelledby="counts-h">
+    <div class="wrap">
+      <header class="sec-h">
+        <p class="eyebrow"><span class="dot"></span> Biodiversidad en cifras</p>
+        <h2 class="h2" id="counts-h">1&nbsp;656 especies de vertebrados <em>terrestres</em></h2>
+        <p class="sec-h__p">Así se repartían en 2022, según la base de datos BIODATACR. A ellas se suman más de 2&nbsp;000 especies de peces y cientos de miles de insectos.</p>
+      </header>
+      <ol class="bars" id="bars">
+        <li style="--v:935"><span class="bars__n" data-count="935">0</span><span class="bars__l">Aves</span><span class="bars__b"><i></i></span><img class="bars__img" data-media="tucan" alt="" loading="lazy" decoding="async"></li>
+        <li style="--v:257"><span class="bars__n" data-count="257">0</span><span class="bars__l">Mamíferos</span><span class="bars__b"><i></i></span><img class="bars__img" data-media="perezoso" alt="" loading="lazy" decoding="async"></li>
+        <li style="--v:248"><span class="bars__n" data-count="248">0</span><span class="bars__l">Reptiles</span><span class="bars__b"><i></i></span><img class="bars__img" data-media="tortuga" alt="" loading="lazy" decoding="async"></li>
+        <li style="--v:216"><span class="bars__n" data-count="216">0</span><span class="bars__l">Anfibios</span><span class="bars__b"><i></i></span><img class="bars__img" data-media="rana" alt="" loading="lazy" decoding="async"></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="doors" aria-labelledby="doors-h">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot"></span> Explora el sitio</p>
+      <h2 class="visually-hidden" id="doors-h">Secciones</h2>
+      <ul class="doors__list">
+        <li><a href="fauna.html" data-hover-img="assets/img/fotos/jaguar.jpg"><i>01</i><span>Fauna</span><small>9 especies · juego «¿Quién se esconde?»</small><svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></li>
+        <li><a href="ecosistemas.html" data-hover-img="assets/img/fotos/territorio.jpg"><i>02</i><span>Ecosistemas</span><small>Mapa interactivo · perfil de altitud</small><svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></li>
+        <li><a href="rescate.html" data-hover-img="assets/img/fotos/org1.jpg"><i>03</i><span>Rescate</span><small>6 centros reales · qué hacer si encuentras un animal</small><svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></li>
+        <li><a href="conservacion.html" data-hover-img="assets/img/fotos/habitats.jpg"><i>04</i><span>Conservación</span><small>200 años de bosque en una línea de tiempo</small><svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="follow" aria-hidden="true"><img alt=""></div>
+  </section>
+</main>
+
+<footer class="ftr" data-theme="dark">
+  <a class="ftr__next" href="fauna.html">
+    <span class="ftr__kick">Sigue explorando</span>
+    <span class="ftr__big">Fauna <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+  </a>
+  <div class="ftr__grid">
+    <div>
+      <p class="ftr__claim">Conocer para <em>proteger.</em></p>
+      <p class="ftr__note">Sitio educativo creado como proyecto final del módulo de Diseño y Desarrollo Web (CEI), con apoyo de inteligencia artificial.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul class="ftr__links"><li><a href="index.html">Inicio</a></li><li><a href="fauna.html">Fauna</a></li><li><a href="ecosistemas.html">Ecosistemas</a></li><li><a href="rescate.html">Centros de rescate</a></li><li><a href="conservacion.html">Conservación</a></li></ul></nav>
+    <div class="ftr__meta">
+      <button class="link-btn" type="button" data-open-credits>Fuentes y créditos de imágenes</button>
+      <p>Datos verificados en fuentes públicas.<br>Las imágenes pertenecen a sus autores.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="credits" id="credits" aria-labelledby="credits-title">
+  <div class="credits__in">
+    <button class="icon-btn credits__x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <h2 id="credits-title">Fuentes y créditos</h2>
+    <div class="credits__cols">
+      <section><h3>Fuentes de los datos</h3><ol id="credits-sources"></ol></section>
+      <section><h3>Fotografías</h3><ul id="credits-media"></ul></section>
+    </div>
+  </div>
+</dialog>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

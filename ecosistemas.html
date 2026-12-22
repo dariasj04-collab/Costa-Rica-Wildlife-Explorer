@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecosistemas · Costa Rica Wildlife Explorer</title>
+<meta name="description" content="Mapa interactivo de siete regiones de Costa Rica y perfil de altitud.">
+<meta name="theme-color" content="#050d09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23050d09'/%3E%3Ccircle cx='27' cy='12' r='3' fill='%23c8f560'/%3E%3Cpath d='M8 25c5-1 7-9 12-9s7 6 12 5' fill='none' stroke='%23efebdf' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) d.classList.add('fine');
+  })();
+</script>
+</head>
+<body data-page="eco">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+<div class="wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="index.html" aria-label="Costa Rica Wildlife Explorer, inicio"><svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 25c5-1 7-9 12-9s7 6 12 5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 30c4 0 8-2 12-2s8 2 12 2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2"/><circle cx="27" cy="12" r="2.2" fill="currentColor"/></svg><span class="logo__txt">Costa Rica<br><b>Wildlife Explorer</b></span></a>
+  <nav class="nav" aria-label="Principal"><a href="fauna.html" class="nav__link"><i>01</i>Fauna</a><a href="ecosistemas.html" class="nav__link is-active" aria-current="page"><i>02</i>Ecosistemas</a><a href="rescate.html" class="nav__link"><i>03</i>Centros de rescate</a><a href="conservacion.html" class="nav__link"><i>04</i>Conservación</a></nav>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__txt">Menú</span><span class="burger__ico" aria-hidden="true"><i></i><i></i></span></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu__preview" aria-hidden="true"><img alt="" src="assets/img/mono-capuchino.jpg"></div>
+  <ol class="menu__list"><li><a href="index.html" data-img="assets/img/mono-capuchino.jpg"><i>00</i><span>Inicio</span></a></li><li><a href="fauna.html" data-img="assets/img/fotos/jaguar.jpg"><i>01</i><span>Fauna</span></a></li><li><a href="ecosistemas.html" data-img="assets/img/fotos/territorio.jpg" aria-current="page"><i>02</i><span>Ecosistemas</span></a></li><li><a href="rescate.html" data-img="assets/img/fotos/org1.jpg"><i>03</i><span>Centros de rescate</span></a></li><li><a href="conservacion.html" data-img="assets/img/fotos/habitats.jpg"><i>04</i><span>Conservación</span></a></li></ol>
+  <p class="menu__foot">Proyecto final · Diseño y Desarrollo Web · CEI</p>
+</div>
+
+<main id="main">
+  <section class="atlas" data-theme="dark" aria-labelledby="atlas-h">
+    <div class="atlas__side">
+      <p class="eyebrow"><span class="dot"></span> 02 · Ecosistemas</p>
+      <h1 class="atlas__h" id="atlas-h">Siete mundos <em>en un mapa</em></h1>
+      <p class="atlas__p">Toca una región para viajar hasta ella. El mapa se acerca y aparece su ficha.</p>
+      <ol class="atlas__list" id="atlas-list"></ol>
+    </div>
+    <div class="atlas__map" id="atlas-map">
+      <svg class="atlas__svg" id="atlas-svg" viewBox="-40 -40 1080 1053" role="img" aria-label="Mapa esquemático de Costa Rica con siete regiones">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c8f560" stop-opacity=".55"/><stop offset="1" stop-color="#c8f560" stop-opacity="0"/></radialGradient>
+          <clipPath id="land-clip"><path class="land-path"/></clipPath>
+        </defs>
+        <g id="atlas-cam">
+          <g class="sea-lines" id="sea-lines"></g>
+          <path class="land land-path" id="land"/>
+          <g clip-path="url(#land-clip)" id="contours"></g>
+          <path class="land-edge land-path"/>
+          <text class="sea-lbl" x="400" y="740">Océano Pacífico</text>
+          <text class="sea-lbl" x="760" y="90">Mar Caribe</text>
+          <g class="coco-link"><path d="M300 520 Q 230 700 190 850" /><text x="210" y="700" transform="rotate(-62 210 700)">≈ 550 km</text></g>
+          <g id="pins"></g>
+        </g>
+      </svg>
+      <div class="compass" aria-hidden="true">N</div>
+      <p class="atlas__hint" aria-hidden="true">Mapa esquemático · no a escala</p>
+    </div>
+
+    <aside class="region" id="region" aria-live="polite" hidden>
+      <button class="icon-btn region__x" type="button" id="region-x" aria-label="Cerrar región y volver al mapa"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <div class="region__media" id="rg-media"></div>
+      <div class="region__body">
+        <p class="region__n" id="rg-n"></p>
+        <h2 class="region__h" id="rg-name"></h2>
+        <p class="region__eco" id="rg-eco"></p>
+        <p class="region__p" id="rg-text"></p>
+        <dl class="region__dl" id="rg-data"></dl>
+        <p class="region__k">Especies</p>
+        <ul class="region__sp" id="rg-sp"></ul>
+        <div class="region__nav">
+          <button class="btn btn--ghost" type="button" id="rg-prev">Anterior</button>
+          <button class="btn btn--ghost" type="button" id="rg-next">Siguiente <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section class="profile" aria-labelledby="prof-h">
+    <div class="wrap">
+      <header class="sec-h">
+        <p class="eyebrow"><span class="dot"></span> Perfil de altitud</p>
+        <h2 class="h2" id="prof-h">Cruza el país <em>de costa a costa</em></h2>
+        <p class="sec-h__p">Arrastra el marcador desde el Pacífico hasta el Caribe pasando por la cordillera de Talamanca. Con cada metro de altura cambian el clima, el bosque y sus habitantes.</p>
+      </header>
+      <div class="prof" id="prof">
+        <svg class="prof__svg" id="prof-svg" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8f560" stop-opacity=".35"/><stop offset="1" stop-color="#c8f560" stop-opacity="0"/></linearGradient></defs>
+          <g id="prof-bands"></g>
+          <path id="prof-area" fill="url(#pg)"/>
+          <path id="prof-line" fill="none" stroke="#c8f560" stroke-width="2"/>
+          <line id="prof-cur" y1="0" y2="420" stroke="#efebdf" stroke-dasharray="3 5"/>
+          <circle id="prof-dot" r="9" fill="#c8f560"/>
+        </svg>
+        <div class="prof__labels" aria-hidden="true"><span>Pacífico</span><span>Cerro Chirripó · 3 821 m</span><span>Caribe</span></div>
+        <input class="prof__range" id="prof-range" type="range" min="0" max="1000" value="460" aria-label="Posición en el perfil, de la costa del Pacífico a la del Caribe">
+        <div class="prof__read" aria-live="polite">
+          <p class="prof__alt"><span id="prof-alt">0</span> m</p>
+          <div><p class="prof__zone" id="prof-zone"></p><p class="prof__desc" id="prof-desc"></p></div>
+        </div>
+        <p class="prof__note">Perfil esquemático y rangos de altitud aproximados, con fines educativos.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr" data-theme="dark">
+  <a class="ftr__next" href="rescate.html">
+    <span class="ftr__kick">Sigue explorando</span>
+    <span class="ftr__big">Centros de rescate <svg class="arr" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+  </a>
+  <div class="ftr__grid">
+    <div>
+      <p class="ftr__claim">Conocer para <em>proteger.</em></p>
+      <p class="ftr__note">Sitio educativo creado como proyecto final del módulo de Diseño y Desarrollo Web (CEI), con apoyo de inteligencia artificial.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul class="ftr__links"><li><a href="index.html">Inicio</a></li><li><a href="fauna.html">Fauna</a></li><li><a href="ecosistemas.html">Ecosistemas</a></li><li><a href="rescate.html">Centros de rescate</a></li><li><a href="conservacion.html">Conservación</a></li></ul></nav>
+    <div class="ftr__meta">
+      <button class="link-btn" type="button" data-open-credits>Fuentes y créditos de imágenes</button>
+      <p>Datos verificados en fuentes públicas.<br>Las imágenes pertenecen a sus autores.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="credits" id="credits" aria-labelledby="credits-title">
+  <div class="credits__in">
+    <button class="icon-btn credits__x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <h2 id="credits-title">Fuentes y créditos</h2>
+    <div class="credits__cols">
+      <section><h3>Fuentes de los datos</h3><ol id="credits-sources"></ol></section>
+      <section><h3>Fotografías</h3><ul id="credits-media"></ul></section>
+    </div>
+  </div>
+</dialog>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/eco.js"></script>
+</body>
+</html>

@@ -4,9 +4,11 @@
    ========================================================= */
 
 window.MEDIA = {
-  mono:       { src: 'assets/img/mono-capuchino.jpg',   alt: 'Mono capuchino cariblanco entre la vegetación', by: 'Imagen añadida con IA', lic: 'Origen y licencia sin confirmar' },
-  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Tiburones bajo la superficie del océano atravesada por rayos de luz', by: 'Imagen añadida con IA', lic: 'Origen y licencia sin confirmar' },
-  tiburon:    { src: 'assets/img/oceano-tiburon.jpg',   alt: 'Tiburón oceánico de puntas blancas visto desde arriba', by: 'Imagen añadida con IA', lic: 'Origen y licencia sin confirmar' },
+  mono: { src: 'assets/img/mono-capuchino.jpg', alt: 'Mono capuchino cariblanco entre las ramas', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  monoPortada: { src: 'assets/img/mono-portada.jpg', alt: 'Mono capuchino cariblanco mirando de frente', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Superficie del océano vista desde abajo, atravesada por rayos de luz', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  tiburon: { src: 'assets/img/oceano-tiburon.jpg', alt: 'Tiburón oceánico de puntas blancas acompañado de peces piloto', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  tiburonFondo: { src: 'assets/img/oceano-tiburon-fondo.jpg', alt: 'Tiburón oceánico de puntas blancas acompañado de peces piloto', by: 'Unsplash', lic: 'Licencia de Unsplash' },
   quetzal:    { src: 'assets/img/fotos/quetzal.jpg',    alt: 'Quetzal macho en el Parque Nacional Los Quetzales', by: 'Giles Laurent', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg' },
   jaguar:     { src: 'assets/img/fotos/jaguar.jpg',     alt: 'Jaguar descansando en Costa Rica', by: 'Justin Jensen', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Panthera_onca._Jaguar._Costa_Rica.jpg' },
   lapa:       { src: 'assets/img/fotos/lapa.jpg',       alt: 'Pareja de lapas rojas entre las hojas', by: 'Tim from Ithaca', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Ara_macao_-Costa_Rica-8_(1).jpg' },

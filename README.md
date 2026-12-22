@@ -119,7 +119,7 @@ Tener las cinco páginas completas y añadir animaciones e interacciones que, co
 
 ### Qué ha sido más difícil de controlar
 
-El código. En Tico Guide tuve más control, porque lo construí desde cero. También me limitaron los créditos de Figma Make: no pude aplicar los prompts con todo el detalle que necesitaba. Además, la IA añadió tres fotos cuyo origen no conozco.
+El código. En Tico Guide tuve más control, porque lo construí desde cero. También me limitaron los créditos de Figma Make: no pude aplicar los prompts con todo el detalle que necesitaba. Además, la IA había añadido tres fotos sin indicar su origen, y las sustituí por otras de Unsplash.
 
 ### Qué partes del código hubo que corregir
 

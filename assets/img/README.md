@@ -4,9 +4,6 @@ Imágenes que usa la web, con su autor y licencia. Las fotos sin optimizar no se
 
 | Archivo | Qué muestra | Autor | Licencia |
 |---|---|---|---|
-| `mono-capuchino.jpg` | Mono capuchino cariblanco entre la vegetación | _sin confirmar_ | _pendiente_ |
-| `oceano-superficie.jpg` | Tiburones bajo la superficie del océano atravesada por rayos de luz | _sin confirmar_ | _pendiente_ |
-| `oceano-tiburon.jpg` | Tiburón oceánico de puntas blancas visto desde arriba | _sin confirmar_ | _pendiente_ |
 | `fotos/quetzal.jpg` | Quetzal macho en el Parque Nacional Los Quetzales | [Giles Laurent](https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg) | CC BY-SA 4.0 |
 | `fotos/jaguar.jpg` | Jaguar descansando en Costa Rica | [Justin Jensen](https://commons.wikimedia.org/wiki/File:Panthera_onca._Jaguar._Costa_Rica.jpg) | CC BY 2.0 |
 | `fotos/lapa.jpg` | Pareja de lapas rojas entre las hojas | [Tim from Ithaca](https://commons.wikimedia.org/wiki/File:Ara_macao_-Costa_Rica-8_%281%29.jpg) | CC BY 2.0 |
@@ -29,3 +26,8 @@ Imágenes que usa la web, con su autor y licencia. Las fotos sin optimizar no se
 | `fotos/jaguar-banner.jpg` | Jaguar mirando de frente (banner de Fauna) | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
 | `fotos/tortugas-playa.jpg` | Tortugas marinas adultas en una playa de arena oscura | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
 | `fotos/lapas-banner.jpg` | Dos lapas rojas posadas en una rama | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `mono-capuchino.jpg` | Mono capuchino cariblanco entre las ramas | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `mono-portada.jpg` | Mono capuchino cariblanco mirando de frente | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `oceano-superficie.jpg` | Superficie del océano vista desde abajo, atravesada por rayos de luz | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `oceano-tiburon.jpg` | Tiburón oceánico de puntas blancas acompañado de peces piloto | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |
+| `oceano-tiburon-fondo.jpg` | Tiburón oceánico de puntas blancas acompañado de peces piloto | Unsplash (falta el nombre del fotógrafo) | [Licencia de Unsplash](https://unsplash.com/license) |

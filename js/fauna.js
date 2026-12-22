@@ -84,7 +84,7 @@
   var frame = d.getElementById('g-frame'), pic = d.getElementById('g-pic'), opts = d.getElementById('g-opts');
   var msg = d.getElementById('g-msg'), next = d.getElementById('g-next'), rEl = d.getElementById('g-round'), sEl = d.getElementById('g-score');
   var round = 0, score = 0, deck = [];
-  var CROPS = { jaguar: [42, 40], lapa: [45, 35], perezoso: [52, 38], rana: [50, 42], quetzal: [48, 30], tucan: [55, 40], capuchino: [50, 28], tortuga: [40, 55], oceanico: [50, 50] };
+  var CROPS = { jaguar: [42, 40], lapa: [45, 35], perezoso: [52, 38], rana: [50, 42], quetzal: [48, 30], tucan: [55, 40], capuchino: [41, 25], tortuga: [40, 55], oceanico: [44, 36] };
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function start() { deck = shuffle(SP).slice(0, 5); round = 0; score = 0; sEl.textContent = 0; show(); }
   function show() {

@@ -16,7 +16,8 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 - ✅ Variables de color y tipografía.
 - ✅ Diseño adaptable a escritorio, tablet y móvil.
 - ✅ Corregir el desborde de los títulos en móvil.
-- 🔄 Sustituir las fotos sin origen conocido y optimizar las nuevas.
+- ✅ Cambiar las fotos elegidas por la autora y optimizarlas.
+- ✅ Sustituir las tres fotos sin origen conocido por otras de Unsplash.
 
 ## Interacción
 - ✅ Menú, filtros, fichas, juego, mapa, línea de tiempo y árbol de compromisos.
@@ -25,8 +26,9 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 ## Calidad y entrega
 - ✅ Aplicar `SKILLS.md`.
 - ⬜ Pasar el validador del W3C.
-- 🔄 Completar en el README los prompts y la comparación.
-- ⬜ Revisión de la autora y fusión de las ramas en `main`.
+- ✅ Completar en el README los prompts y la comparación.
+- ✅ Fusión de las ramas en `main`, con el visto bueno de la autora.
+- 🔄 Revisión final de la autora en ordenador y móvil.
 - ⬜ Publicar la web y anotar la URL.
 - ⬜ Entregar en Google Classroom (22-12-2026, 23:59).
 
@@ -40,11 +42,13 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 | 22-12-2026 | Comparación de la web con los wireframes y el diseño originales; páginas v2 en Figma | Claude, a petición de la autora |
 | 22-12-2026 | Revisión en móvil: se detecta un desborde en Inicio, Fauna y Rescate | Claude |
 | 22-12-2026 | Se comprueba que la web usaba tres librerías no permitidas; prueba en una copia con JavaScript nativo | Autora y Claude |
+| 22-12-2026 | La autora elige siete fotos de Unsplash; se ajusta su encuadre en escritorio y móvil | Autora y Claude |
 | 22-12-2026 | Creación del repositorio, ramas de IA y documentación | Autora y Claude |
 
 ## Decisiones
 - **JavaScript nativo:** las reglas de la PEC no permiten librerías externas. Las capturas de ambas versiones son casi iguales; lo que más cambia es la inercia del scroll.
 - **Diseño:** no se modifica sin permiso de la autora.
 - **Originales de Figma:** se conservan para mostrar el proceso.
-- **Fotos:** se sustituyen las que no tienen autor ni licencia conocidos.
+- **Fotos:** la autora elige las imágenes; las que no tenían origen conocido se cambiaron por fotos de Unsplash.
+- **Tortugas:** la foto muestra adultas y no crías, así que se cambió el texto de esa sección.
 - **Temática:** distinta de la de Tico Guide, aunque los dos proyectos tratan sobre Costa Rica.

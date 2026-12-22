@@ -33,7 +33,7 @@ Estado a 22-12-2026: ✅ comprobado · 🔄 en parte · ⬜ pendiente
 
 ## Rendimiento
 - ✅ `loading="lazy"` en las imágenes que no están en la primera pantalla.
-- 🔄 Imágenes en JPG. Falta optimizar las nuevas.
+- ✅ Fotos nuevas reducidas a un máximo de 2200 px de ancho.
 
 ## Validación
 - ✅ HTML sin errores con `html-validate`.

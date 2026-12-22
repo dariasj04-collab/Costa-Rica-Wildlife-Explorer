@@ -4,9 +4,11 @@
    ========================================================= */
 
 window.MEDIA = {
-  mono:       { src: 'assets/img/mono-capuchino.jpg',   alt: 'Mono capuchino cariblanco entre la vegetación', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
-  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Tiburones bajo la superficie del océano atravesada por rayos de luz', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
-  tiburon:    { src: 'assets/img/oceano-tiburon.jpg',   alt: 'Tiburón oceánico de puntas blancas visto desde arriba', by: 'Imagen aportada por la autora', lic: 'Verificar derechos de uso' },
+  mono: { src: 'assets/img/mono-capuchino.jpg', alt: 'Mono capuchino cariblanco entre las ramas', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  monoPortada: { src: 'assets/img/mono-portada.jpg', alt: 'Mono capuchino cariblanco mirando de frente', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  superficie: { src: 'assets/img/oceano-superficie.jpg', alt: 'Superficie del océano vista desde abajo, atravesada por rayos de luz', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  tiburon: { src: 'assets/img/oceano-tiburon.jpg', alt: 'Tiburón oceánico de puntas blancas acompañado de peces piloto', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  tiburonFondo: { src: 'assets/img/oceano-tiburon-fondo.jpg', alt: 'Tiburón oceánico de puntas blancas acompañado de peces piloto', by: 'Unsplash', lic: 'Licencia de Unsplash' },
   quetzal:    { src: 'assets/img/fotos/quetzal.jpg',    alt: 'Quetzal macho en el Parque Nacional Los Quetzales', by: 'Giles Laurent', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg' },
   jaguar:     { src: 'assets/img/fotos/jaguar.jpg',     alt: 'Jaguar descansando en Costa Rica', by: 'Justin Jensen', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Panthera_onca._Jaguar._Costa_Rica.jpg' },
   lapa:       { src: 'assets/img/fotos/lapa.jpg',       alt: 'Pareja de lapas rojas entre las hojas', by: 'Tim from Ithaca', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Ara_macao_-Costa_Rica-8_(1).jpg' },
@@ -19,8 +21,12 @@ window.MEDIA = {
   arenal:     { src: 'assets/img/fotos/arenal.jpg',     alt: 'Volcán Arenal sobre el bosque', by: 'Bernard Gagnon', lic: 'CC0', page: 'https://commons.wikimedia.org/wiki/File:Arenal_Volcano_01.jpg' },
   osa:        { src: 'assets/img/fotos/osa.jpg',        alt: 'Sendero en el Parque Nacional Corcovado', by: 'rob Stoeltje', lic: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Corcovado_National_Park_(8457345978).jpg' },
   monteverde: { src: 'assets/img/fotos/territorio.jpg', alt: 'Montañas de Monteverde cubiertas de bosque', by: 'Cephas', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Monteverde_Costa_Rica_01.jpg' },
-  nuboso:     { src: 'assets/img/fotos/habitats.jpg',   alt: 'Bosque continuo en las laderas de Monteverde', by: 'Cephas', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Monteverde_Costa_Rica_03.jpg' },
+  nuboso:     { src: 'assets/img/fotos/bosque-nuboso.jpg', alt: 'Niebla entre las laderas de un bosque tropical', by: 'Unsplash', lic: 'Licencia de Unsplash' },
   fragmento:  { src: 'assets/img/fotos/amenazas.jpg',   alt: 'Fragmento de bosque rodeado de plantaciones de palma', by: 'T. R. Shankar Raman', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Oil_palm_forest_fragment_Costa_Rica.JPG' },
+  jaguarRetrato: { src: 'assets/img/fotos/jaguar-retrato.jpg', alt: 'Jaguar mirando de frente entre la vegetación', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  jaguarBanner: { src: 'assets/img/fotos/jaguar-banner.jpg', alt: 'Jaguar mirando de frente entre la vegetación', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  playa: { src: 'assets/img/fotos/tortugas-playa.jpg', alt: 'Tortugas marinas adultas en una playa de arena oscura', by: 'Unsplash', lic: 'Licencia de Unsplash' },
+  lapas: { src: 'assets/img/fotos/lapas-banner.jpg', alt: 'Dos lapas rojas posadas en una rama', by: 'Unsplash', lic: 'Licencia de Unsplash' },
   org1:       { src: 'assets/img/fotos/org1.jpg',       alt: 'Perezoso en un centro de rehabilitación de Costa Rica', by: 'Connor Lee', lic: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_(rehabilitation_center,_Costa_Rica).jpg' },
   org2:       { src: 'assets/img/fotos/org2.jpg',       alt: 'Mono aullador de manto', by: 'Paul Harrison', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Mantled_howler_Alouatta_palliata_Costa_Rica_9371.jpg' },
   org3:       { src: 'assets/img/fotos/org3.jpg',       alt: 'Lapa roja en vuelo', by: 'ImagePerson', lic: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:Scarlet_Macaw_(Ara_macao)_Costa_Rica_8598.jpg' },

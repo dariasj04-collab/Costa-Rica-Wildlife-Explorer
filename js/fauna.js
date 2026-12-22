@@ -26,7 +26,7 @@
     });
     c.addEventListener('mouseleave', function () { c.style.transform = ''; });
   });
-  if (M) gsap.from(list.children, { y: 80, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .07, scrollTrigger: { trigger: list, start: 'top 85%' } });
+  if (M) Anima.from(list.children, { y: 80, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: .07, scroll: { trigger: list, start: 'top 85%' } });
 
   /* filtros */
   var fwrap = d.getElementById('filters');
@@ -44,8 +44,7 @@
       if (ok) shown.push(li);
     });
     count.textContent = shown.length;
-    if (M) gsap.fromTo(shown, { y: 40, opacity: 0, scale: .96 }, { y: 0, opacity: 1, scale: 1, duration: .8, ease: 'expo.out', stagger: .05 });
-    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    if (M) Anima.fromTo(shown, { y: 40, opacity: 0, scale: .96 }, { y: 0, opacity: 1, scale: 1, duration: .8, ease: 'expo.out', stagger: .05 });
   }
 
   /* ---------- Ficha ---------- */
@@ -65,8 +64,8 @@
     d.getElementById('sh-fact').textContent = s.dato;
     d.getElementById('sh-tags').innerHTML = s.tags.map(function (t) { return '<li>' + t + '</li>'; }).join('');
     if (M && sheet.open) {
-      gsap.fromTo(im, { scale: 1.15, opacity: 0 }, { scale: 1, opacity: 1, duration: 1, ease: 'expo.out' });
-      gsap.fromTo('.sheet__body > *', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'expo.out', stagger: .03 });
+      Anima.fromTo(im, { scale: 1.15, opacity: 0 }, { scale: 1, opacity: 1, duration: 1, ease: 'expo.out' });
+      Anima.fromTo('.sheet__body > *', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'expo.out', stagger: .03 });
     }
   }
   function openSp(id) { var i = SP.findIndex(function (s) { return s.id === id; }); if (i < 0) return; fill(i); if (!sheet.open) CR.open(sheet); history.replaceState(null, '', '#' + id); }
@@ -102,7 +101,7 @@
       b.addEventListener('click', function () { answer(b, c2.id === s.id, s); });
       opts.appendChild(b);
     });
-    if (M) gsap.from(opts.children, { y: 20, opacity: 0, duration: .6, ease: 'expo.out', stagger: .06 });
+    if (M) Anima.from(opts.children, { y: 20, opacity: 0, duration: .6, ease: 'expo.out', stagger: .06 });
   }
   function answer(btn, ok, s) {
     opts.querySelectorAll('.opt').forEach(function (b) { b.disabled = true; if (b.textContent === s.nombre) b.classList.add('is-right'); });

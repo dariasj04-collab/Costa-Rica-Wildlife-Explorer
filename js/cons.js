@@ -69,7 +69,7 @@
     var m = F[0]; F.forEach(function (f) { if (y >= f.y) m = f; });
     if (m !== lastM) {
       lastM = m; tT.textContent = m.y + ' · ' + m.t; tD.textContent = m.d;
-      if (M) gsap.fromTo('.tl__card', { x: -14, opacity: 0 }, { x: 0, opacity: 1, duration: .6, ease: 'expo.out' });
+      if (M) Anima.fromTo('.tl__card', { x: -14, opacity: 0 }, { x: 0, opacity: 1, duration: .6, ease: 'expo.out' });
       marks.querySelectorAll('button').forEach(function (b) { b.classList.toggle('is-on', +b.dataset.y === m.y); });
     }
     rng.setAttribute('aria-valuetext', y + ': ' + Math.round(pct) + ' % de cobertura forestal');
@@ -80,14 +80,14 @@
     if (tw) tw.kill();
     if (!M) { set(y); return; }
     obj.y = +rng.value;
-    tw = gsap.to(obj, { y: y, duration: dur, ease: 'power2.inOut', onUpdate: function () { set(obj.y); } });
+    tw = Anima.to(obj, { y: y, duration: dur, ease: 'power2.inOut', onUpdate: function () { set(obj.y); } });
   }
   rng.addEventListener('input', function () { if (tw) tw.kill(); set(+rng.value); });
   var play = d.getElementById('tl-play');
   function story() {
     if (!M) { set(2019); return; }
     if (tw) tw.kill(); set(1800); obj.y = 1800;
-    tw = gsap.timeline()
+    tw = Anima.timeline()
       .to(obj, { y: 1950, duration: 2.2, ease: 'power1.inOut', onUpdate: function () { set(obj.y); } })
       .to(obj, { y: 1987, duration: 2.6, ease: 'power1.inOut', onUpdate: function () { set(obj.y); } }, '+=.5')
       .to(obj, { y: 2019, duration: 3.2, ease: 'power1.inOut', onUpdate: function () { set(obj.y); } }, '+=1');
@@ -101,7 +101,7 @@
 
   /* ---------- Metas ---------- */
   CR.inView(d.querySelector('.rings'), 'is-in', .3);
-  if (M) gsap.from('.threat__list li', { y: 50, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: '.threat__list', start: 'top 88%' } });
+  if (M) Anima.from('.threat__list li', { y: 50, opacity: 0, duration: 1, ease: 'expo.out', stagger: .08, scroll: { trigger: '.threat__list', start: 'top 88%' } });
 
   /* ---------- Árbol de compromisos ---------- */
   var svg = d.getElementById('tree-svg'), msg = d.getElementById('tree-msg'), boxes = d.querySelectorAll('#pledge input');
@@ -124,7 +124,7 @@
     }
     svg.innerHTML = s;
     msg.textContent = MSG[n];
-    if (M) gsap.from(svg.querySelectorAll('.leaf'), { scale: 0, transformOrigin: 'center', transformBox: 'fill-box', duration: .8, ease: 'back.out(2)', stagger: .03 });
+    if (M) Anima.from(svg.querySelectorAll('.leaf'), { scale: 0, transformOrigin: 'center', transformBox: 'fill-box', duration: .8, ease: 'back.out(2)', stagger: .03 });
   }
   var saved = [];
   try { saved = JSON.parse(localStorage.getItem('crwe-pledge') || '[]'); } catch (e) {}

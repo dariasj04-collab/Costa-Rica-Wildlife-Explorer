@@ -597,9 +597,10 @@ html:not(.fine) .fine-only, html.fine .touch-only { display: none; }
 .ring svg { width: min(100%, 260px); transform: rotate(-90deg); }
 .ring circle { fill: none; stroke-width: 9; }
 .ring__bg { stroke: rgba(5, 13, 9, .08); }
-.ring__goal { stroke: rgba(5, 13, 9, .22); stroke-dasharray: var(--goal) 100; stroke-width: 9; }
-.ring__now { stroke: var(--leaf); stroke-linecap: round; stroke-dasharray: 0 100; transition: stroke-dasharray 2s var(--ease); }
-.rings.is-in .ring__now { stroke-dasharray: var(--now) 100; }
+/* Radio 52: la circunferencia mide 326.7, así que cada 1 % son 3.267 */
+.ring__goal { stroke: rgba(5, 13, 9, .22); stroke-dasharray: calc(var(--goal) * 3.267px) 326.7px; stroke-width: 9; }
+.ring__now { stroke: var(--leaf); stroke-linecap: round; stroke-dasharray: 0px 326.7px; transition: stroke-dasharray 2s var(--ease); }
+.rings.is-in .ring__now { stroke-dasharray: calc(var(--now) * 3.267px) 326.7px; }
 .ring figcaption { margin-top: 1.2rem; font-size: 1.05rem; font-weight: 600; }
 .ring figcaption b { display: block; font-size: clamp(2.8rem, 5vw, 4.4rem); font-weight: 800; letter-spacing: -.06em; line-height: 1; }
 .ring figcaption small { display: block; max-width: 22rem; margin-top: .6rem; font-size: .88rem; font-weight: 400; color: rgba(5, 13, 9, .65); }

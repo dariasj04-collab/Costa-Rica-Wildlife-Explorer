@@ -25,7 +25,7 @@ Web **frontend** sobre la biodiversidad de Costa Rica, construida con apoyo de I
 
 ## Calidad y entrega
 - ✅ Aplicar `SKILLS.md`.
-- ⬜ Pasar el validador del W3C.
+- ✅ Pasar el validador del W3C (motor `vnu` en local).
 - ✅ Completar en el README los prompts y la comparación.
 - ✅ Fusión de las ramas en `main`, con el visto bueno de la autora.
 - 🔄 Revisión final de la autora en ordenador y móvil.

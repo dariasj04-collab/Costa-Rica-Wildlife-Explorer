@@ -16,6 +16,7 @@ El trabajo de la IA va en ramas propias para que se vea qué generó y se pueda 
 | `ia/documentacion` | `README`, `PLAN`, `AGENTS`, `SKILLS` y `GIT` |
 | `ia/fotos` | Coloca las fotos elegidas por la autora y ajusta su encuadre |
 | `ia/fichas-fauna` | Corrige tres fichas de especies que apuntaban a una región inexistente |
+| `ia/validacion-w3c` | Corrige los errores que señala el validador del W3C |
 | `ia/tipografia` | Cambia Newsreader por Roboto Mono, a petición de la autora |
 
 Cada rama parte de la anterior, así que se fusionan en ese orden.

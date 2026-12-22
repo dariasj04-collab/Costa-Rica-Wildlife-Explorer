@@ -37,4 +37,5 @@ Estado a 22-12-2026: ✅ comprobado · 🔄 en parte · ⬜ pendiente
 
 ## Validación
 - ✅ HTML sin errores con `html-validate`.
-- ⬜ Validador del W3C para HTML y CSS: <https://validator.w3.org> y <https://jigsaw.w3.org/css-validator/>
+- ✅ HTML sin errores con `vnu`, el motor del validador del W3C, ejecutado en local.
+- ✅ CSS revisado con el mismo motor. Solo avisa de `paint-order` y `r`, dos propiedades de SVG válidas que aún no reconoce.
